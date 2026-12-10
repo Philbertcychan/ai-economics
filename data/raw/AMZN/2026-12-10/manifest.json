@@ -1,0 +1,35 @@
+{
+  "ticker": "AMZN",
+  "cik": "0001018724",
+  "pulled_at": "2026-12-10T01:30:57Z",
+  "files": [
+    {
+      "path": "companyfacts.json",
+      "bytes": 4554378,
+      "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
+      "fetched_at": "2026-12-10T01:30:57Z"
+    },
+    {
+      "path": "submissions-001.json",
+      "bytes": 316232,
+      "sha256": "6ffcb5898153ee0284bc4c375f40aa95e78724fb3c797e07320cd1813c36e168",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724-submissions-001.json",
+      "fetched_at": "2026-12-10T01:30:57Z"
+    },
+    {
+      "path": "submissions-002.json",
+      "bytes": 26874,
+      "sha256": "414b4bac5786fdd2ea851dbbda1fff6b39d8281ca2133bc700661d58d44e0293",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724-submissions-002.json",
+      "fetched_at": "2026-12-10T01:30:57Z"
+    },
+    {
+      "path": "submissions.json",
+      "bytes": 159820,
+      "sha256": "718793cf61a484505c028d5d5fa3e0ae623a76f8e30f3b1a095fe36d00119d7b",
+      "source_url": "https://data.sec.gov/submissions/CIK0001018724.json",
+      "fetched_at": "2026-12-10T01:30:57Z"
+    }
+  ]
+}

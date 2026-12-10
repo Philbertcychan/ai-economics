@@ -1,0 +1,28 @@
+{
+  "ticker": "CRWV",
+  "cik": "0001769628",
+  "pulled_at": "2026-12-10T01:30:54Z",
+  "files": [
+    {
+      "path": "companyfacts.json",
+      "bytes": 569195,
+      "sha256": "db107413ed110bc97796948be9bc14f8ac78ba9601e2c628feef97850e05380f",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001769628.json",
+      "fetched_at": "2026-12-10T01:30:54Z"
+    },
+    {
+      "path": "submissions-001.json",
+      "bytes": 29106,
+      "sha256": "97df2f350696b6d460e24c2fc66bbd059299d2af59d1797fe606bc804cd54017",
+      "source_url": "https://data.sec.gov/submissions/CIK0001769628-submissions-001.json",
+      "fetched_at": "2026-12-10T01:30:54Z"
+    },
+    {
+      "path": "submissions.json",
+      "bytes": 157690,
+      "sha256": "2103cfc057cad0a49d4086de6ee80b178d727c2d7def1c1316a8063ef6df229b",
+      "source_url": "https://data.sec.gov/submissions/CIK0001769628.json",
+      "fetched_at": "2026-12-10T01:30:53Z"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-24T21:13:04Z",
+  "as_of": "2026-12-10T01:30:53Z",
   "companies": [
     {
       "ticker": "CRWV",
@@ -35,8 +35,8 @@
       "model_status": "no-model",
       "latest_filing": {
         "form": "10-Q",
-        "date": "2026-08-26",
-        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+        "date": "2026-12-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
       },
       "has_data": true
     },

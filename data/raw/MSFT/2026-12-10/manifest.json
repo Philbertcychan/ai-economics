@@ -1,0 +1,35 @@
+{
+  "ticker": "MSFT",
+  "cik": "0000789019",
+  "pulled_at": "2026-12-10T01:30:56Z",
+  "files": [
+    {
+      "path": "companyfacts.json",
+      "bytes": 4938072,
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "fetched_at": "2026-12-10T01:30:56Z"
+    },
+    {
+      "path": "submissions-001.json",
+      "bytes": 307574,
+      "sha256": "d010567869be54e65b22000117742ab19a1b7c9860d95334dc63a8badf4f8bd0",
+      "source_url": "https://data.sec.gov/submissions/CIK0000789019-submissions-001.json",
+      "fetched_at": "2026-12-10T01:30:55Z"
+    },
+    {
+      "path": "submissions-002.json",
+      "bytes": 243994,
+      "sha256": "16980020e51b933c1632de2b8edb3f87b7c4356a7155f745f4dc2b337697d3ec",
+      "source_url": "https://data.sec.gov/submissions/CIK0000789019-submissions-002.json",
+      "fetched_at": "2026-12-10T01:30:55Z"
+    },
+    {
+      "path": "submissions.json",
+      "bytes": 186088,
+      "sha256": "b6609f48cbbaa083d7d142ab6f20782fabf2a0c345d5c5217ad8933e3580fe44",
+      "source_url": "https://data.sec.gov/submissions/CIK0000789019.json",
+      "fetched_at": "2026-12-10T01:30:55Z"
+    }
+  ]
+}

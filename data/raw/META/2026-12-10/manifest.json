@@ -1,0 +1,35 @@
+{
+  "ticker": "META",
+  "cik": "0001326801",
+  "pulled_at": "2026-12-10T01:30:59Z",
+  "files": [
+    {
+      "path": "companyfacts.json",
+      "bytes": 2810958,
+      "sha256": "f8e539cea9d363752df2f9bb33078c19ae897ff7f34d49fe4d9a732d032b94f7",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
+      "fetched_at": "2026-12-10T01:30:59Z"
+    },
+    {
+      "path": "submissions-001.json",
+      "bytes": 314967,
+      "sha256": "15f9d29df6e1742cd6dc0c4c95a3fb4971af2e39b5a6f20f6b68b88782f69968",
+      "source_url": "https://data.sec.gov/submissions/CIK0001326801-submissions-001.json",
+      "fetched_at": "2026-12-10T01:30:58Z"
+    },
+    {
+      "path": "submissions-002.json",
+      "bytes": 195039,
+      "sha256": "d44bd42355c1f5975ee0edcbdcf8cf0e003f4da8d7d37f30cac878264f619730",
+      "source_url": "https://data.sec.gov/submissions/CIK0001326801-submissions-002.json",
+      "fetched_at": "2026-12-10T01:30:58Z"
+    },
+    {
+      "path": "submissions.json",
+      "bytes": 157686,
+      "sha256": "212bd7fb64c60bd396383526117a5a0eb8748353e39f35554babcba1b7f20014",
+      "source_url": "https://data.sec.gov/submissions/CIK0001326801.json",
+      "fetched_at": "2026-12-10T01:30:58Z"
+    }
+  ]
+}
