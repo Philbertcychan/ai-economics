@@ -1039,9 +1039,6 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 13511,New York State Elec & Gas Corp,625,Upper Mechanicville,1,NY,NYIS,Conventional Hydroelectric,WAT,HY,8.2,9.2,(OA) Out of service but expected to return to service in next calendar year,OA,1983,9
 13511,New York State Elec & Gas Corp,625,Upper Mechanicville,2,NY,NYIS,Conventional Hydroelectric,WAT,HY,8.2,9.2,(OS) Out of service and NOT expected to return to service in next calendar year,OS,1983,9
 14328,Pacific Gas & Electric Co.,626,Oak Flat,1,CA,CISO,Conventional Hydroelectric,WAT,HY,1.4,1.3,(OA) Out of service but expected to return to service in next calendar year,OA,1985,11
-6455,"Duke Energy Florida, LLC",627,Bayboro,P1,FL,FPC,Petroleum Liquids,DFO,GT,56.7,37.0,(OP) Operating,OP,1973,4
-6455,"Duke Energy Florida, LLC",627,Bayboro,P2,FL,FPC,Petroleum Liquids,DFO,GT,56.7,18.5,(OP) Operating,OP,1973,4
-6455,"Duke Energy Florida, LLC",627,Bayboro,P4,FL,FPC,Petroleum Liquids,DFO,GT,56.7,41.0,(OP) Operating,OP,1973,4
 6455,"Duke Energy Florida, LLC",628,Crystal River,1GTA,FL,FPC,Natural Gas Fired Combined Cycle,NG,CT,310.3,243.0,(OP) Operating,OP,2018,10
 6455,"Duke Energy Florida, LLC",628,Crystal River,1GTB,FL,FPC,Natural Gas Fired Combined Cycle,NG,CT,310.3,242.0,(OP) Operating,OP,2018,10
 6455,"Duke Energy Florida, LLC",628,Crystal River,2GTA,FL,FPC,Natural Gas Fired Combined Cycle,NG,CT,310.3,245.0,(OP) Operating,OP,2018,11
@@ -3327,7 +3324,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 13902,NorthWestern Energy (MT Hydro),2186,Holter,HOL1,MT,NWMT,Conventional Hydroelectric,WAT,HY,15.0,15.0,(OP) Operating,OP,1918,7
 13902,NorthWestern Energy (MT Hydro),2186,Holter,HOL2,MT,NWMT,Conventional Hydroelectric,WAT,HY,15.0,15.0,(OP) Operating,OP,1918,7
 13902,NorthWestern Energy (MT Hydro),2186,Holter,HOL3,MT,NWMT,Conventional Hydroelectric,WAT,HY,15.0,15.0,(OP) Operating,OP,1918,7
-13902,NorthWestern Energy (MT Hydro),2186,Holter,HOL4,MT,NWMT,Conventional Hydroelectric,WAT,HY,9.6,12.0,(OA) Out of service but expected to return to service in next calendar year,OA,1918,7
+13902,NorthWestern Energy (MT Hydro),2186,Holter,HOL4,MT,NWMT,Conventional Hydroelectric,WAT,HY,9.6,14.6,(OA) Out of service but expected to return to service in next calendar year,OA,1918,7
 60973,Energy Keepers Inc,2188,Selis Ksanka Qlispe,KER1,MT,NWMT,Conventional Hydroelectric,WAT,HY,70.6,70.6,(OP) Operating,OP,1938,10
 60973,Energy Keepers Inc,2188,Selis Ksanka Qlispe,KER2,MT,NWMT,Conventional Hydroelectric,WAT,HY,70.6,70.6,(OP) Operating,OP,1949,5
 60973,Energy Keepers Inc,2188,Selis Ksanka Qlispe,KER3,MT,NWMT,Conventional Hydroelectric,WAT,HY,86.6,86.6,(OP) Operating,OP,1954,11
@@ -3627,7 +3624,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 63033,"Gilbert Power, LLC",2393,Gilbert,8,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CA,135.0,90.0,(OP) Operating,OP,1977,5
 63033,"Gilbert Power, LLC",2393,Gilbert,9,NJ,PJM,Natural Gas Fired Combustion Turbine,NG,GT,161.0,152.7,(OP) Operating,OP,1996,7
 67826,"Parkway Generation Operating, LLC",2398,Bergen Generating Station,1101,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CT,112.5,120.0,(OP) Operating,OP,1995,6
-67826,"Parkway Generation Operating, LLC",2398,Bergen Generating Station,1201,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CT,112.5,110.0,(OP) Operating,OP,1995,6
+67826,"Parkway Generation Operating, LLC",2398,Bergen Generating Station,1201,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CT,112.5,120.0,(OP) Operating,OP,1995,6
 67826,"Parkway Generation Operating, LLC",2398,Bergen Generating Station,1301,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CT,112.5,115.0,(OP) Operating,OP,1995,6
 67826,"Parkway Generation Operating, LLC",2398,Bergen Generating Station,1401,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CT,112.5,115.0,(OP) Operating,OP,1995,6
 67826,"Parkway Generation Operating, LLC",2398,Bergen Generating Station,1501,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CA,325.2,204.0,(OP) Operating,OP,1959,5
@@ -4283,6 +4280,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 20977,City of Woodsfield - (OH),2945,Anadarko,8,OH,PJM,Petroleum Liquids,DFO,IC,1.5,1.5,(SB) Standby/Backup: available for service but not normally used,SB,1965,1
 20977,City of Woodsfield - (OH),2945,Anadarko,9,OH,PJM,Petroleum Liquids,DFO,IC,2.1,2.1,(SB) Standby/Backup: available for service but not normally used,SB,1971,1
 14063,Oklahoma Gas & Electric Co,2951,Horseshoe Lake,10,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,GT,60.5,45.8,(OP) Operating,OP,2001,6
+14063,Oklahoma Gas & Electric Co,2951,Horseshoe Lake,11,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,GT,224.0,224.0,(OP) Operating,OP,2026,11
+14063,Oklahoma Gas & Electric Co,2951,Horseshoe Lake,12,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,GT,224.0,224.0,(OP) Operating,OP,2026,11
 14063,Oklahoma Gas & Electric Co,2951,Horseshoe Lake,8,OK,SWPP,Natural Gas Steam Turbine,NG,ST,443.0,377.0,(OP) Operating,OP,1969,6
 14063,Oklahoma Gas & Electric Co,2951,Horseshoe Lake,9,OK,SWPP,Natural Gas Fired Combustion Turbine,NG,GT,60.5,45.0,(OP) Operating,OP,2001,6
 14063,Oklahoma Gas & Electric Co,2952,Muskogee,4,OK,SWPP,Natural Gas Steam Turbine,NG,ST,572.0,498.0,(OP) Operating,OP,1977,12
@@ -5868,6 +5867,9 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 520,Illinois Power Generating Co,6017,Newton,1,IL,MISO,Conventional Steam Coal,SUB,ST,617.4,595.0,(OP) Operating,OP,1977,11
 55729,Duke Energy Kentucky Inc,6018,East Bend,2,KY,PJM,Conventional Steam Coal,BIT,ST,772.0,600.0,(OP) Operating,OP,1981,3
 64225,Energy Harbor Nuclear Generation LLC,6020,Perry,1,OH,PJM,Nuclear,NUC,ST,1311.6,1240.0,(OP) Operating,OP,1987,11
+64225,Energy Harbor Nuclear Generation LLC,6020,Perry,DIV1,OH,PJM,Petroleum Liquids,DFO,IC,7.0,7.0,(SB) Standby/Backup: available for service but not normally used,SB,1987,11
+64225,Energy Harbor Nuclear Generation LLC,6020,Perry,DIV2,OH,PJM,Petroleum Liquids,DFO,IC,7.0,7.0,(SB) Standby/Backup: available for service but not normally used,SB,1987,11
+64225,Energy Harbor Nuclear Generation LLC,6020,Perry,DIV3,OH,PJM,Petroleum Liquids,DFO,IC,2.9,2.6,(SB) Standby/Backup: available for service but not normally used,SB,1987,11
 30151,"Tri-State G & T Assn, Inc",6021,Craig (CO),1,CO,WACM,Conventional Steam Coal,SUB,ST,446.4,427.0,(OP) Operating,OP,1980,7
 30151,"Tri-State G & T Assn, Inc",6021,Craig (CO),2,CO,WACM,Conventional Steam Coal,SUB,ST,446.4,410.0,(OP) Operating,OP,1979,11
 30151,"Tri-State G & T Assn, Inc",6021,Craig (CO),3,CO,WACM,Conventional Steam Coal,SUB,ST,534.8,448.0,(OP) Operating,OP,1984,10
@@ -5901,6 +5903,11 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 5416,"Duke Energy Carolinas, LLC",6038,McGuire,2,NC,DUK,Nuclear,NUC,ST,1220.3,1157.6,(OP) Operating,OP,1984,3
 64225,Energy Harbor Nuclear Generation LLC,6040,Beaver Valley,1,PA,PJM,Nuclear,NUC,ST,923.4,907.0,(OP) Operating,OP,1976,9
 64225,Energy Harbor Nuclear Generation LLC,6040,Beaver Valley,2,PA,PJM,Nuclear,NUC,ST,923.4,901.0,(OP) Operating,OP,1987,11
+64225,Energy Harbor Nuclear Generation LLC,6040,Beaver Valley,DG1-1,PA,PJM,Petroleum Liquids,DFO,IC,2.9,2.9,(SB) Standby/Backup: available for service but not normally used,SB,1976,5
+64225,Energy Harbor Nuclear Generation LLC,6040,Beaver Valley,DG1-2,PA,PJM,Petroleum Liquids,DFO,IC,2.9,2.9,(SB) Standby/Backup: available for service but not normally used,SB,1976,5
+64225,Energy Harbor Nuclear Generation LLC,6040,Beaver Valley,DG2-1,PA,PJM,Petroleum Liquids,DFO,IC,4.2,4.2,(SB) Standby/Backup: available for service but not normally used,SB,1987,8
+64225,Energy Harbor Nuclear Generation LLC,6040,Beaver Valley,DG2-2,PA,PJM,Petroleum Liquids,DFO,IC,4.2,4.2,(SB) Standby/Backup: available for service but not normally used,SB,1987,8
+64225,Energy Harbor Nuclear Generation LLC,6040,Beaver Valley,DGERF,PA,PJM,Petroleum Liquids,DFO,IC,2.6,2.6,(SB) Standby/Backup: available for service but not normally used,SB,1976,5
 5580,"East Kentucky Power Coop, Inc",6041,H L Spurlock,1,KY,PJM,Conventional Steam Coal,BIT,ST,357.6,300.0,(OP) Operating,OP,1977,9
 5580,"East Kentucky Power Coop, Inc",6041,H L Spurlock,2,KY,PJM,Conventional Steam Coal,BIT,ST,592.1,510.0,(OP) Operating,OP,1981,3
 5580,"East Kentucky Power Coop, Inc",6041,H L Spurlock,3,KY,PJM,Conventional Steam Coal,BIT,ST,329.4,268.0,(OP) Operating,OP,2005,3
@@ -6132,6 +6139,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 55983,Luminant Generation Company LLC,6146,Martin Lake,2,TX,ERCO,Conventional Steam Coal,SUB,ST,793.2,820.0,(OP) Operating,OP,1978,5
 55983,Luminant Generation Company LLC,6146,Martin Lake,3,TX,ERCO,Conventional Steam Coal,SUB,ST,793.2,820.0,(OP) Operating,OP,1979,4
 64225,Energy Harbor Nuclear Generation LLC,6149,Davis Besse,1,OH,PJM,Nuclear,NUC,ST,925.2,894.0,(OP) Operating,OP,1977,11
+64225,Energy Harbor Nuclear Generation LLC,6149,Davis Besse,EDG1,OH,PJM,Petroleum Liquids,DFO,IC,2.6,2.6,(SB) Standby/Backup: available for service but not normally used,SB,1973,1
+64225,Energy Harbor Nuclear Generation LLC,6149,Davis Besse,EDG2,OH,PJM,Petroleum Liquids,DFO,IC,2.6,2.6,(SB) Standby/Backup: available for service but not normally used,SB,1973,1
 18642,Tennessee Valley Authority,6150,Bellefonte,DG-1,AL,TVA,Petroleum Liquids,DFO,IC,7.0,7.0,(OS) Out of service and NOT expected to return to service in next calendar year,OS,1998,12
 18642,Tennessee Valley Authority,6150,Bellefonte,DG-2,AL,TVA,Petroleum Liquids,DFO,IC,7.0,7.0,(OS) Out of service and NOT expected to return to service in next calendar year,OS,1998,12
 18642,Tennessee Valley Authority,6151,Raccoon Mountain,1,TN,TVA,Hydroelectric Pumped Storage,WAT,PS,428.4,404.7,(OP) Operating,OP,1979,1
@@ -11312,6 +11321,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 4254,Consumers Energy Co - (MI),55087,Zeeland Generating Station,2B,MI,MISO,Natural Gas Fired Combined Cycle,NG,CT,188.7,154.0,(OP) Operating,OP,2002,8
 4254,Consumers Energy Co - (MI),55087,Zeeland Generating Station,2C,MI,MISO,Natural Gas Fired Combined Cycle,NG,CA,213.4,215.0,(OP) Operating,OP,2002,8
 4945,Dearborn Industrial Gen Inc,55088,Dearborn Industrial Generation,GT 1,MI,MISO,Natural Gas Fired Combined Cycle,NG,CT,157.3,175.0,(OP) Operating,OP,2001,7
+4945,Dearborn Industrial Gen Inc,55088,Dearborn Industrial Generation,GT1,MI,MISO,Natural Gas Fired Combined Cycle,NG,CT,157.3,175.0,(OP) Operating,OP,2001,7
 4945,Dearborn Industrial Gen Inc,55088,Dearborn Industrial Generation,GT2,MI,MISO,Natural Gas Fired Combined Cycle,NG,CT,157.3,175.0,(OP) Operating,OP,2001,7
 4945,Dearborn Industrial Gen Inc,55088,Dearborn Industrial Generation,GTP1,MI,MISO,Natural Gas Fired Combustion Turbine,NG,GT,195.3,165.0,(OP) Operating,OP,1999,6
 4945,Dearborn Industrial Gen Inc,55088,Dearborn Industrial Generation,ST1,MI,MISO,Other Gases,BFG,CA,238.0,250.0,(OP) Operating,OP,2001,8
@@ -11905,7 +11915,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 924,"Associated Electric Coop, Inc",55340,Dell Power Station,CTG1,AR,AECI,Natural Gas Fired Combined Cycle,NG,CT,199.3,148.0,(OP) Operating,OP,2007,8
 924,"Associated Electric Coop, Inc",55340,Dell Power Station,CTG2,AR,AECI,Natural Gas Fired Combined Cycle,NG,CT,199.3,157.0,(OP) Operating,OP,2007,8
 924,"Associated Electric Coop, Inc",55340,Dell Power Station,STG,AR,AECI,Natural Gas Fired Combined Cycle,NG,CA,280.5,173.0,(OP) Operating,OP,2007,8
-67192,"RWE Americas, LLC",55342,Woodstock Windfarm,WIND,MN,MISO,Onshore Wind Turbine,WND,WT,9.2,9.2,(OP) Operating,OP,1999,5
+70946,"RWE Clean Energy DCE Operations, LLC",55342,Woodstock Windfarm,WIND,MN,MISO,Onshore Wind Turbine,WND,WT,9.2,9.2,(OP) Operating,OP,1999,5
 15473,Public Service Co of NM,55343,Luna Energy Facility,CTG1,NM,PNM,Natural Gas Fired Combined Cycle,NG,CT,175.0,150.5,(OP) Operating,OP,2006,4
 15473,Public Service Co of NM,55343,Luna Energy Facility,CTG2,NM,PNM,Natural Gas Fired Combined Cycle,NG,CT,175.0,150.5,(OP) Operating,OP,2006,4
 15473,Public Service Co of NM,55343,Luna Energy Facility,STG1,NM,PNM,Natural Gas Fired Combined Cycle,NG,CA,300.0,258.0,(OP) Operating,OP,2006,4
@@ -14610,7 +14620,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 56619,Air Force Civil Engineer Center,57253,MA Military Reservation Wind Project,2,MA,ISNE,Onshore Wind Turbine,WND,WT,1.5,1.5,(OP) Operating,OP,2011,11
 56619,Air Force Civil Engineer Center,57253,MA Military Reservation Wind Project,3,MA,ISNE,Onshore Wind Turbine,WND,WT,1.5,1.5,(OP) Operating,OP,2011,11
 56618,Victor Valley Community College District,57254,Victor Valley CC CPV Solar,1PV,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OS) Out of service and NOT expected to return to service in next calendar year,OS,2010,6
-67192,"RWE Americas, LLC",57256,PA Solar Park,1,PA,PJM,Solar Photovoltaic,SUN,PV,10.1,10.0,(OP) Operating,OP,2012,10
+70946,"RWE Clean Energy DCE Operations, LLC",57256,PA Solar Park,1,PA,PJM,Solar Photovoltaic,SUN,PV,10.1,10.0,(OP) Operating,OP,2012,10
 56617,Iowa Lakes Community College,57257,Iowa Lakes Community College Wind Farm,VMN82,IA,MISO,Onshore Wind Turbine,WND,WT,1.7,1.0,(OP) Operating,OP,2005,2
 64634,"Cedro Hill Wind, LLC",57260,Cedro Hill Wind LLC,1,TX,ERCO,Onshore Wind Turbine,WND,WT,150.0,150.0,(OP) Operating,OP,2010,12
 64634,"Cedro Hill Wind, LLC",57260,Cedro Hill Wind LLC,2,TX,ERCO,Onshore Wind Turbine,WND,WT,150.0,150.0,(OP) Operating,OP,2010,12
@@ -14681,7 +14691,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 15399,Avangrid Power LLC,57317,San Luis Valley Solar Ranch,1,CO,PSCO,Solar Photovoltaic,SUN,PV,35.0,35.0,(OP) Operating,OP,2011,12
 63287,"Axium Arizona Renewables, LLC",57318,"Poseidon Solar, LLC",1,AZ,SRP,Solar Photovoltaic,SUN,PV,20.0,20.0,(OP) Operating,OP,2011,12
 15399,Avangrid Power LLC,57319,Big Horn Wind II,1,WA,AVRN,Onshore Wind Turbine,WND,WT,50.0,50.0,(OP) Operating,OP,2011,1
-15399,Avangrid Power LLC,57320,Juniper Canyon I Wind Project,1,WA,AVRN,Onshore Wind Turbine,WND,WT,151.2,148.8,(OP) Operating,OP,2011,3
+15399,Avangrid Power LLC,57320,Juniper Canyon I Wind Project,1,WA,AVRN,Onshore Wind Turbine,WND,WT,136.4,148.8,(OP) Operating,OP,2011,3
 63026,"Oppidum Renewables USA, LLC",57321,Mayberry Solar LLC,1PV,NC,DUK,Solar Photovoltaic,SUN,PV,1.2,1.2,(OP) Operating,OP,2011,10
 56672,Targa Co-Generation LLC,57322,Mont Belvieu Cogeneration Unit,GT01,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,GT,15.0,12.3,(OP) Operating,OP,2009,7
 803,Arizona Public Service Co,57324,Luke Solar,PV1,AZ,AZPS,Solar Photovoltaic,SUN,PV,11.2,11.2,(OP) Operating,OP,2015,6
@@ -14813,7 +14823,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 64742,"Mountain Air Projects, LLC",57430,Desert Meadow Windfarm,1,ID,IPCO,Onshore Wind Turbine,WND,WT,23.0,23.0,(OP) Operating,OP,2012,12
 64742,"Mountain Air Projects, LLC",57431,Cold Springs Windfarm,1,ID,IPCO,Onshore Wind Turbine,WND,WT,23.0,23.0,(OP) Operating,OP,2012,12
 12667,Minnesota Municipal Power Agny,57432,Oak Glen Wind Farm,1,MN,MISO,Onshore Wind Turbine,WND,WT,44.0,44.0,(OP) Operating,OP,2011,11
-67192,"RWE Americas, LLC",57434,Valley View Transmission LLC,VVT,MN,MISO,Onshore Wind Turbine,WND,WT,10.0,10.0,(OP) Operating,OP,2011,7
+70946,"RWE Clean Energy DCE Operations, LLC",57434,Valley View Transmission LLC,VVT,MN,MISO,Onshore Wind Turbine,WND,WT,10.0,10.0,(OP) Operating,OP,2011,7
 65411,Deriva Energy,57435,Solar Star North Carolina II LLC,1,NC,PJM,Solar Photovoltaic,SUN,PV,1.3,1.0,(OP) Operating,OP,2011,12
 65411,Deriva Energy,57435,Solar Star North Carolina II LLC,2,NC,PJM,Solar Photovoltaic,SUN,PV,1.3,1.0,(OP) Operating,OP,2011,12
 65411,Deriva Energy,57435,Solar Star North Carolina II LLC,3,NC,PJM,Solar Photovoltaic,SUN,PV,1.3,1.0,(OP) Operating,OP,2011,12
@@ -14854,7 +14864,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 34691,Ormat Nevada Inc,57446,McGinness Hills,OEC21,NV,NEVP,Geothermal,GEO,BT,18.0,12.0,(OP) Operating,OP,2015,2
 34691,Ormat Nevada Inc,57446,McGinness Hills,OEC22,NV,NEVP,Geothermal,GEO,BT,18.0,12.0,(OP) Operating,OP,2015,2
 61012,AES Distributed Energy,57447,Laurel Mountain Hybrid,1,WV,PJM,Onshore Wind Turbine,WND,WT,97.6,97.6,(OP) Operating,OP,2011,8
-67192,"RWE Americas, LLC",57448,Pilesgrove,PILE,NJ,PJM,Solar Photovoltaic,SUN,PV,18.0,17.7,(OP) Operating,OP,2011,8
+70946,"RWE Clean Energy DCE Operations, LLC",57448,Pilesgrove,PILE,NJ,PJM,Solar Photovoltaic,SUN,PV,18.0,17.7,(OP) Operating,OP,2011,8
 15399,Avangrid Power LLC,57449,Blue Creek Wind Project,1,OH,PJM,Onshore Wind Turbine,WND,WT,302.0,302.0,(OP) Operating,OP,2011,12
 34691,Ormat Nevada Inc,57451,Tuscarora Geothermal Power Plant,G9200,NV,NEVP,Geothermal,GEO,BT,16.0,10.7,(OP) Operating,OP,2012,1
 34691,Ormat Nevada Inc,57451,Tuscarora Geothermal Power Plant,G9250,NV,NEVP,Geothermal,GEO,BT,16.0,10.7,(OP) Operating,OP,2012,1
@@ -14885,8 +14895,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 56786,Crystal Lake 3 LLC,57468,Crystal Lake 3 LLC,GE1.5,IA,MISO,Onshore Wind Turbine,WND,WT,66.0,66.0,(OP) Operating,OP,2009,12
 56787,Garden Wind LLC,57469,Garden Wind LLC,GE1.5,IA,MISO,Onshore Wind Turbine,WND,WT,150.0,150.0,(OP) Operating,OP,2009,12
 56788,Domtar Paper Company Bennettsville,57470,Marlboro Mill,MG1,SC,SC,Wood/Wood Waste Biomass,BLQ,ST,51.4,34.2,(OP) Operating,OP,2010,9
-67192,"RWE Americas, LLC",57471,Murray Hill Solar,MHNJ,NJ,PJM,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2011,5
-67192,"RWE Americas, LLC",57473,Dartmouth Solar,DSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2011,3
+70946,"RWE Clean Energy DCE Operations, LLC",57471,Murray Hill Solar,MHNJ,NJ,PJM,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2011,5
+70946,"RWE Clean Energy DCE Operations, LLC",57473,Dartmouth Solar,DSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2011,3
 56790,Ralls Wind Farm LLC,57474,Ralls Wind Farm,1,TX,SWPP,Onshore Wind Turbine,WND,WT,10.0,10.0,(OP) Operating,OP,2011,7
 56791,Hudson Ranch Power I LLC,57475,John L. Featherstone Plant,HRP1,CA,IID,Geothermal,GEO,ST,55.0,49.9,(OP) Operating,OP,2012,3
 56795,Chittenden County Solar Partners LLC,57481,Chittenden County Solar Partners,01,VT,ISNE,Solar Photovoltaic,SUN,PV,2.2,2.1,(OP) Operating,OP,2011,5
@@ -14903,10 +14913,10 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 49981,Diamond Generating Corporation,57483,Mariposa Energy Project,CTG3,CA,CISO,Natural Gas Fired Combustion Turbine,NG,GT,49.9,49.9,(OP) Operating,OP,2012,10
 49981,Diamond Generating Corporation,57483,Mariposa Energy Project,CTG4,CA,CISO,Natural Gas Fired Combustion Turbine,NG,GT,49.9,49.9,(OP) Operating,OP,2012,10
 15399,Avangrid Power LLC,57484,Manzana Wind LLC,GEN1,CA,CISO,Onshore Wind Turbine,WND,WT,189.0,189.0,(OP) Operating,OP,2012,12
-67192,"RWE Americas, LLC",57485,Flemington Solar,FSNJ,NJ,PJM,Solar Photovoltaic,SUN,PV,8.0,7.9,(OP) Operating,OP,2011,12
-67192,"RWE Americas, LLC",57486,Frenchtown I Solar,F1NJ,NJ,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2012,1
-67192,"RWE Americas, LLC",57487,Frenchtown II Solar,F2NJ,NJ,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2011,12
-67192,"RWE Americas, LLC",57488,Lebanon Solar,LSNJ,NJ,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2011,12
+70946,"RWE Clean Energy DCE Operations, LLC",57485,Flemington Solar,FSNJ,NJ,PJM,Solar Photovoltaic,SUN,PV,8.0,7.9,(OP) Operating,OP,2011,12
+70946,"RWE Clean Energy DCE Operations, LLC",57486,Frenchtown I Solar,F1NJ,NJ,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2012,1
+70946,"RWE Clean Energy DCE Operations, LLC",57487,Frenchtown II Solar,F2NJ,NJ,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2011,12
+70946,"RWE Clean Energy DCE Operations, LLC",57488,Lebanon Solar,LSNJ,NJ,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2011,12
 61038,"Cube District Energy, LLC",57489,Oak Grove Power Producers,G1,KS,SWPP,Landfill Gas,LFG,IC,1.6,1.5,(OP) Operating,OP,2010,3
 61038,"Cube District Energy, LLC",57489,Oak Grove Power Producers,G2,KS,SWPP,Landfill Gas,LFG,IC,2.0,1.9,(OP) Operating,OP,2013,12
 56819,CSOLAR IV South LLC,57490,Imperial Solar Energy Center South,56819,CA,CISO,Solar Photovoltaic,SUN,PV,128.9,128.9,(OP) Operating,OP,2013,11
@@ -15279,7 +15289,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 64260,Nextera Energy Resources,57835,Alta Wind VIII,AW08,CA,CISO,Onshore Wind Turbine,WND,WT,150.0,150.0,(OP) Operating,OP,2012,1
 57159,L-8 Solar Project LLC,57836,L-8 Solar Project,TSM,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.3,(OP) Operating,OP,2012,5
 59869,"Pinyon Pines Wind II, LLC",57837,Pinyon Pine II,AW09,CA,CISO,Onshore Wind Turbine,WND,WT,132.0,132.0,(OP) Operating,OP,2012,11
-67192,"RWE Americas, LLC",57838,Dartmouth II Solar,D2MA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2012,6
+70946,"RWE Clean Energy DCE Operations, LLC",57838,Dartmouth II Solar,D2MA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2012,6
 57166,Woodbridge Energy Center,57839,Woodbridge Energy Center,CT001,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CT,222.7,207.9,(OP) Operating,OP,2015,11
 57166,Woodbridge Energy Center,57839,Woodbridge Energy Center,CT002,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CT,222.7,206.4,(OP) Operating,OP,2015,10
 57166,Woodbridge Energy Center,57839,Woodbridge Energy Center,ST001,NJ,PJM,Natural Gas Fired Combined Cycle,NG,CA,327.5,312.0,(OP) Operating,OP,2015,11
@@ -15443,7 +15453,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61055,FRB Solar LLC,57930,FRB Solar Farm,UAST,AZ,TEPC,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2011,4
 57309,Holyoke Solar LLC,57931,Holyoke Solar Cooperative at Mueller,PV1,MA,ISNE,Solar Photovoltaic,SUN,PV,2.7,2.7,(OP) Operating,OP,2011,12
 58101,Solar Star California II LLC,57933,Solar Star California II LLC,1,CA,BANC,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2012,8
-67192,"RWE Americas, LLC",57934,Douglas Solar,DOMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2012,12
+70946,"RWE Clean Energy DCE Operations, LLC",57934,Douglas Solar,DOMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2012,12
 7353,Golden Valley Elec Assn Inc,57935,Eva Creek Wind,EVW,AK,NA,Onshore Wind Turbine,WND,WT,24.6,24.6,(OP) Operating,OP,2013,1
 57315,Western Sugar Cooperative,57937,Western Sugar Coop - Scottsbluff,SCB-2,NE,SWPP,Natural Gas Steam Turbine,NG,ST,7.1,5.6,(OP) Operating,OP,2023,9
 57314,"Arq Solutions (Red River), LLC",57938,Arq Solutions Red River,GEN1,LA,MISO,All Other,WH,ST,20.8,20.5,(OP) Operating,OP,2011,2
@@ -15504,10 +15514,10 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 57362,Energy 2001 Inc,57988,Lincoln Landfill,GEN2,CA,CISO,Landfill Gas,LFG,IC,0.8,0.8,(OP) Operating,OP,2004,11
 57362,Energy 2001 Inc,57988,Lincoln Landfill,GEN3,CA,CISO,Landfill Gas,LFG,IC,0.8,0.8,(OP) Operating,OP,2004,11
 57362,Energy 2001 Inc,57988,Lincoln Landfill,GEN4,CA,CISO,Landfill Gas,LFG,IC,0.8,0.8,(OP) Operating,OP,2012,11
-67192,"RWE Americas, LLC",57989,Groveland Solar,GSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,3.2,3.2,(OP) Operating,OP,2012,12
-67192,"RWE Americas, LLC",57990,Shrewsbury Solar,SSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2012,10
+70946,"RWE Clean Energy DCE Operations, LLC",57989,Groveland Solar,GSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,3.2,3.2,(OP) Operating,OP,2012,12
+70946,"RWE Clean Energy DCE Operations, LLC",57990,Shrewsbury Solar,SSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2012,10
 66972,Exus Pennsylvania Wind Holdings,57991,Highland North Wind Farm,1,PA,PJM,Onshore Wind Turbine,WND,WT,74.8,74.8,(OP) Operating,OP,2012,3
-67192,"RWE Americas, LLC",57992,Boston Scientific Solar,BSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.1,1.1,(OP) Operating,OP,2012,12
+70946,"RWE Clean Energy DCE Operations, LLC",57992,Boston Scientific Solar,BSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.1,1.1,(OP) Operating,OP,2012,12
 58289,"NextEra Energy Desert Sunlight 300, LLC",57993,"Desert Sunlight 300, LLC",DSL1,CA,CISO,Solar Photovoltaic,SUN,PV,40.3,40.3,(OP) Operating,OP,2013,11
 58289,"NextEra Energy Desert Sunlight 300, LLC",57993,"Desert Sunlight 300, LLC",DSL10,CA,CISO,Solar Photovoltaic,SUN,PV,30.2,30.2,(OP) Operating,OP,2013,11
 58289,"NextEra Energy Desert Sunlight 300, LLC",57993,"Desert Sunlight 300, LLC",DSL11,CA,CISO,Solar Photovoltaic,SUN,PV,20.2,20.2,(OP) Operating,OP,2013,11
@@ -15580,7 +15590,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 57389,IKEA Property Inc,58028,IKEA Tejon 345,PV,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2011,4
 57311,"Luminace Solar Federal, LLC",58029,Constellation New Energy Inc,PV1,NJ,PJM,Solar Photovoltaic,SUN,PV,3.9,3.9,(OP) Operating,OP,2011,12
 56990,NJR Clean Energy Ventures Corporation,58030,Reeves Station Rd East,REEVE,NJ,PJM,Solar Photovoltaic,SUN,PV,5.5,5.5,(OP) Operating,OP,2012,10
-67192,"RWE Americas, LLC",58032,Padelford Solar,PSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.2,2.2,(OP) Operating,OP,2012,12
+70946,"RWE Clean Energy DCE Operations, LLC",58032,Padelford Solar,PSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.2,2.2,(OP) Operating,OP,2012,12
 60281,"Altus Power America Management, LLC",58034,Nickel 1 Solar Facility,1,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2012,11
 57406,Deepwater Wind Block Island LLC,58035,Block Island Wind Farm,BIWF,RI,ISNE,Offshore Wind Turbine,WND,WS,30.0,29.3,(OP) Operating,OP,2016,12
 57407,Riverside Renewable Energy,58036,Riverside Renewable Energy LLC,1,NJ,PJM,Solar Photovoltaic,SUN,PV,7.5,7.5,(OP) Operating,OP,2011,11
@@ -15596,9 +15606,9 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 57414,Eli Lilly and Company,58043,Lilly Technical Center,4,IN,MISO,Petroleum Liquids,DFO,IC,2.0,2.0,(SB) Standby/Backup: available for service but not normally used,SB,2010,6
 57414,Eli Lilly and Company,58043,Lilly Technical Center,K401,IN,MISO,Petroleum Liquids,DFO,IC,1.0,1.0,(SB) Standby/Backup: available for service but not normally used,SB,2015,5
 60025,Greenbacker Renewable Energy Corporation,58045,Community Wind South,GEN1,MN,MISO,Onshore Wind Turbine,WND,WT,30.0,30.0,(OP) Operating,OP,2012,12
-57422,"Electric Glass Fiber America, LLC",58046,Works 53,1,NC,DUK,Petroleum Liquids,DFO,IC,1.0,1.0,(SB) Standby/Backup: available for service but not normally used,SB,1967,1
-57422,"Electric Glass Fiber America, LLC",58046,Works 53,2,NC,DUK,Petroleum Liquids,DFO,IC,1.2,1.2,(SB) Standby/Backup: available for service but not normally used,SB,1975,1
-57422,"Electric Glass Fiber America, LLC",58046,Works 53,3,NC,DUK,Petroleum Liquids,DFO,IC,0.8,0.8,(SB) Standby/Backup: available for service but not normally used,SB,1988,1
+68099,"Saint-Gobain Adfors America, Inc.",58046,Works 53,1,NC,DUK,Petroleum Liquids,DFO,IC,1.0,1.0,(SB) Standby/Backup: available for service but not normally used,SB,1967,1
+68099,"Saint-Gobain Adfors America, Inc.",58046,Works 53,2,NC,DUK,Petroleum Liquids,DFO,IC,1.2,1.2,(SB) Standby/Backup: available for service but not normally used,SB,1975,1
+68099,"Saint-Gobain Adfors America, Inc.",58046,Works 53,3,NC,DUK,Petroleum Liquids,DFO,IC,0.8,0.8,(SB) Standby/Backup: available for service but not normally used,SB,1988,1
 57423,PPG Monroeville Chemicals Center,58047,PPG Monroeville Chemicals Center,2,PA,PJM,Petroleum Liquids,DFO,IC,0.3,0.3,(SB) Standby/Backup: available for service but not normally used,SB,2000,9
 57423,PPG Monroeville Chemicals Center,58047,PPG Monroeville Chemicals Center,3,PA,PJM,Petroleum Liquids,DFO,IC,0.8,0.8,(SB) Standby/Backup: available for service but not normally used,SB,1998,10
 67362,"Mozart Wind, LLC",58048,Mozart Wind Farm,1,TX,ERCO,Onshore Wind Turbine,WND,WT,30.0,30.0,(OP) Operating,OP,2012,12
@@ -15626,7 +15636,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 60039,REC Solar,58068,SunE CPS1 LLC,1,TX,ERCO,Solar Photovoltaic,SUN,PV,10.0,9.9,(OP) Operating,OP,2012,5
 57445,Pasadena Refining System Inc,58069,PRSI FCC Generator,55M1,TX,ERCO,Petroleum Coke,PC,ST,4.7,3.0,(OS) Out of service and NOT expected to return to service in next calendar year,OS,1979,4
 57446,FRIT Solar Inc,58070,Mercer Mall,1,NJ,PJM,Solar Photovoltaic,SUN,PV,1.1,1.1,(OP) Operating,OP,2012,3
-67192,"RWE Americas, LLC",58071,Windwalkers LLC,1,IA,MISO,Onshore Wind Turbine,WND,WT,1.6,1.6,(OP) Operating,OP,2011,9
+70946,"RWE Clean Energy DCE Operations, LLC",58071,Windwalkers LLC,1,IA,MISO,Onshore Wind Turbine,WND,WT,1.6,1.6,(OP) Operating,OP,2011,9
 65432,CVI CleanCapital Solar 1 LLC,58073,SEPV 1,SEPV,CA,CISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2012,5
 65432,CVI CleanCapital Solar 1 LLC,58074,SEPV 2,SEPV,CA,CISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2012,6
 57448,Frontier El Dorado Refinery LLC,58075,El Dorado Refinery,L3804,KS,SWPP,Natural Gas Fired Combustion Turbine,NG,GT,38.9,32.0,(SB) Standby/Backup: available for service but not normally used,SB,1996,1
@@ -15648,7 +15658,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 57313,Tesla Inc.,58086,Intel Folsom,1,CA,BANC,Solar Photovoltaic,SUN,PV,0.5,0.5,(OP) Operating,OP,2010,7
 57313,Tesla Inc.,58086,Intel Folsom,2,CA,BANC,Solar Photovoltaic,SUN,PV,0.5,0.5,(OP) Operating,OP,2010,7
 49893,Invenergy Services LLC,58088,Stony Creek Wind Farm NY,1,NY,NYIS,Onshore Wind Turbine,WND,WT,94.4,94.4,(OP) Operating,OP,2013,11
-67192,"RWE Americas, LLC",58089,Roeder Family Wind Farm LLC,1,IA,MISO,Onshore Wind Turbine,WND,WT,1.6,1.6,(OP) Operating,OP,2011,9
+70946,"RWE Clean Energy DCE Operations, LLC",58089,Roeder Family Wind Farm LLC,1,IA,MISO,Onshore Wind Turbine,WND,WT,1.6,1.6,(OP) Operating,OP,2011,9
 63068,CVI CleanCapital Solar 4 LLC,58090,Middlesex Apple Orchard Solar,SEF-1,NJ,PJM,Solar Photovoltaic,SUN,PV,1.3,1.3,(OP) Operating,OP,2013,4
 63068,CVI CleanCapital Solar 4 LLC,58090,Middlesex Apple Orchard Solar,SEF-2,NJ,PJM,Solar Photovoltaic,SUN,PV,3.4,3.4,(OP) Operating,OP,2013,4
 60281,"Altus Power America Management, LLC",58091,Keystone Solar,KSTN,PA,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2012,9
@@ -15775,7 +15785,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 58144,BMW Manufacturing Co LLC,58173,BMW Manufacturing Co,GT601,SC,DUK,Landfill Gas,LFG,GT,5.5,5.0,(OP) Operating,OP,2009,6
 58144,BMW Manufacturing Co LLC,58173,BMW Manufacturing Co,GT602,SC,DUK,Landfill Gas,LFG,GT,5.5,5.0,(OP) Operating,OP,2009,6
 58144,BMW Manufacturing Co LLC,58173,BMW Manufacturing Co,ZENPV,SC,DUK,Solar Photovoltaic,SUN,PV,0.1,0.1,(OP) Operating,OP,2012,1
-67192,"RWE Americas, LLC",58174,Wilson Solar (MA),WSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2013,6
+70946,"RWE Clean Energy DCE Operations, LLC",58174,Wilson Solar (MA),WSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2013,6
 58129,Four Rivers Sanitation Authority,58177,Kishwaukee CHP Plant,1,IL,PJM,Other Waste Biomass,OBG,IC,1.0,1.0,(OP) Operating,OP,2010,1
 58129,Four Rivers Sanitation Authority,58177,Kishwaukee CHP Plant,2,IL,PJM,Other Waste Biomass,OBG,IC,1.0,1.0,(OP) Operating,OP,2010,6
 58129,Four Rivers Sanitation Authority,58177,Kishwaukee CHP Plant,3,IL,PJM,Other Waste Biomass,OBG,IC,1.0,1.0,(OP) Operating,OP,2010,5
@@ -15800,6 +15810,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 58159,Penn State University,58194,West Campus Steam Plant,CT2,PA,PJM,Natural Gas Fired Combustion Turbine,NG,GT,6.1,4.5,(OP) Operating,OP,2021,12
 58159,Penn State University,58194,West Campus Steam Plant,WC 4,PA,PJM,Natural Gas Steam Turbine,NG,ST,2.9,1.5,(OP) Operating,OP,2017,2
 58159,Penn State University,58194,West Campus Steam Plant,WC 5,PA,PJM,Natural Gas Steam Turbine,NG,ST,2.2,1.5,(OP) Operating,OP,2017,2
+58159,Penn State University,58194,West Campus Steam Plant,WC 6,PA,PJM,Natural Gas Steam Turbine,NG,ST,2.8,1.8,(OP) Operating,OP,2021,12
 58159,Penn State University,58194,West Campus Steam Plant,WC6,PA,PJM,Natural Gas Steam Turbine,NG,ST,2.8,1.8,(OP) Operating,OP,2021,12
 58159,Penn State University,58195,East Campus Steam Plant,CT1,PA,PJM,Natural Gas Fired Combustion Turbine,NG,GT,7.0,7.4,(OP) Operating,OP,2011,6
 58163,POET Biorefining Lake Crystal,58197,POET Biorefining Lake Crystal,1,MN,MISO,Petroleum Liquids,DFO,IC,6.0,6.0,(OP) Operating,OP,2005,4
@@ -15834,7 +15845,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 58180,"Blackwell Wind, LLC",58209,"NextEra-Blackwell Wind, LLC",WT,OK,SWPP,Onshore Wind Turbine,WND,WT,59.8,59.8,(OP) Operating,OP,2012,12
 58185,"FirstLight Power Resources, Inc. - MA",58210,NFM Solar Power LLC,1,MA,ISNE,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2012,3
 58182,"SunE AZ2, LLC",58213,Saddle Mountain Solar I,AZ2,AZ,AZPS,Solar Photovoltaic,SUN,PV,15.0,15.0,(OP) Operating,OP,2012,12
-67192,"RWE Americas, LLC",58214,West Greenwich Solar,WGRI,RI,ISNE,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2013,5
+70946,"RWE Clean Energy DCE Operations, LLC",58214,West Greenwich Solar,WGRI,RI,ISNE,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2013,5
 3046,Duke Energy Progress - (NC),58215,Lee Combined Cycle Plant,1A,NC,DUK,Natural Gas Fired Combined Cycle,NG,CT,221.0,170.0,(OP) Operating,OP,2012,12
 3046,Duke Energy Progress - (NC),58215,Lee Combined Cycle Plant,1B,NC,DUK,Natural Gas Fired Combined Cycle,NG,CT,221.0,170.0,(OP) Operating,OP,2012,12
 3046,Duke Energy Progress - (NC),58215,Lee Combined Cycle Plant,1C,NC,DUK,Natural Gas Fired Combined Cycle,NG,CT,221.0,170.0,(OP) Operating,OP,2012,12
@@ -16043,7 +16054,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 63068,CVI CleanCapital Solar 4 LLC,58359,Corning Pharmaceutical Glass,GG,NJ,PJM,Solar Photovoltaic,SUN,PV,2.3,2.3,(OP) Operating,OP,2012,9
 63068,CVI CleanCapital Solar 4 LLC,58360,Atlantic Coast Freezers Solar Facility,ACF,NJ,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2012,4
 63068,CVI CleanCapital Solar 4 LLC,58361,Williams-Sonoma Solar Facility,WS,NJ,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2011,12
-67192,"RWE Americas, LLC",58362,Quittacas Pond Solar,QPMA,MA,ISNE,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2013,12
+70946,"RWE Clean Energy DCE Operations, LLC",58362,Quittacas Pond Solar,QPMA,MA,ISNE,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2013,12
 58353,NextEra Energy Majestic Wind,58363,Majestic II Wind,WND1,TX,SWPP,Onshore Wind Turbine,WND,WT,79.6,79.6,(OP) Operating,OP,2012,8
 61944,MN8 Energy LLC,58364,Tissington Solar,MC,NJ,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2019,9
 58355,SPS Atwell Island LLC,58366,Atwell Island,1,CA,CISO,Solar Photovoltaic,SUN,PV,20.2,17.4,(OP) Operating,OP,2013,3
@@ -16072,7 +16083,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 803,Arizona Public Service Co,58383,Hyder II Hybrid,H214M,AZ,AZPS,Batteries,MWH,BA,14.0,14.0,(OP) Operating,OP,2023,4
 803,Arizona Public Service Co,58383,Hyder II Hybrid,PV1,AZ,AZPS,Solar Photovoltaic,SUN,PV,14.0,14.0,(OP) Operating,OP,2013,12
 58372,Boise Project Board of Control,58384,Fargo Drop,GEN1,ID,IPCO,Conventional Hydroelectric,WAT,HY,1.1,1.1,(OP) Operating,OP,2013,4
-67192,"RWE Americas, LLC",58385,Northbridge Solar,NSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2013,8
+70946,"RWE Clean Energy DCE Operations, LLC",58385,Northbridge Solar,NSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2013,8
 58373,CU Solar LLC,58386,CU Solar Plant,CU,OH,PJM,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2013,4
 59139,SunEdison LLC,58387,CES Sterling LLC,1,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2013,2
 59873,"Solar Star California XIX, LLC",58388,Solar Star 1,AVS1,CA,CISO,Solar Photovoltaic,SUN,PV,39.0,38.0,(OP) Operating,OP,2014,3
@@ -16274,7 +16285,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 58488,Alaska Environmental Power,58511,Delta Wind Farm,NW1,AK,NA,Onshore Wind Turbine,WND,WT,0.1,0.1,(OP) Operating,OP,2008,9
 60281,"Altus Power America Management, LLC",58512,Cornerstone Power Vineland I LLC,PV1,NJ,PJM,Solar Photovoltaic,SUN,PV,3.1,3.1,(OP) Operating,OP,2012,2
 60281,"Altus Power America Management, LLC",58513,Ironwood Solar LLC,0937,CA,CISO,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2012,4
-67192,"RWE Americas, LLC",58514,Desert Hot Springs Solar,DHCA,CA,CISO,Solar Photovoltaic,SUN,PV,2.3,2.2,(OP) Operating,OP,2013,12
+70946,"RWE Clean Energy DCE Operations, LLC",58514,Desert Hot Springs Solar,DHCA,CA,CISO,Solar Photovoltaic,SUN,PV,2.3,2.2,(OP) Operating,OP,2013,12
 58492,Chattanooga Metropolitan Airport,58515,Chattanooga Metropolitan Airport Solar,GEN1,TN,TVA,Solar Photovoltaic,SUN,PV,0.9,0.7,(OP) Operating,OP,2011,12
 58492,Chattanooga Metropolitan Airport,58515,Chattanooga Metropolitan Airport Solar,GEN2,TN,TVA,Solar Photovoltaic,SUN,PV,1.0,0.8,(OP) Operating,OP,2013,6
 58492,Chattanooga Metropolitan Airport,58515,Chattanooga Metropolitan Airport Solar,GEN3,TN,TVA,Solar Photovoltaic,SUN,PV,0.6,0.4,(OP) Operating,OP,2019,4
@@ -16341,13 +16352,13 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61038,"Cube District Energy, LLC",58559,Bi-County Gas Producers,GEN1,TN,TVA,Landfill Gas,LFG,IC,1.0,0.9,(OP) Operating,OP,2011,8
 61038,"Cube District Energy, LLC",58559,Bi-County Gas Producers,GEN2,TN,TVA,Landfill Gas,LFG,IC,2.0,1.9,(OP) Operating,OP,2013,12
 58524,South Boston Energy LLC,58560,Halifax County Biomass,STG1,VA,PJM,Wood/Wood Waste Biomass,WDS,ST,49.9,45.4,(OP) Operating,OP,2013,11
-67192,"RWE Americas, LLC",58561,Merrimac Solar,MSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2013,12
+70946,"RWE Clean Energy DCE Operations, LLC",58561,Merrimac Solar,MSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2013,12
 5701,El Paso Electric Co,58562,Montana Power Station,GT-1,TX,EPE,Natural Gas Fired Combustion Turbine,NG,GT,131.8,88.0,(OP) Operating,OP,2015,3
 5701,El Paso Electric Co,58562,Montana Power Station,GT-2,TX,EPE,Natural Gas Fired Combustion Turbine,NG,GT,131.8,88.0,(OP) Operating,OP,2015,3
 5701,El Paso Electric Co,58562,Montana Power Station,GT-3,TX,EPE,Natural Gas Fired Combustion Turbine,NG,GT,131.8,88.0,(OP) Operating,OP,2016,5
 5701,El Paso Electric Co,58562,Montana Power Station,GT-4,TX,EPE,Natural Gas Fired Combustion Turbine,NG,GT,131.8,88.0,(OP) Operating,OP,2016,9
 58526,Hometown Bio Energy LLC,58563,Hometown Bio Energy LLC,HTBE,MN,MISO,Other Waste Biomass,OBG,IC,8.0,7.6,(OP) Operating,OP,2013,12
-67192,"RWE Americas, LLC",58564,Frenchtown III Solar,F3NJ,NJ,PJM,Solar Photovoltaic,SUN,PV,7.9,7.9,(OP) Operating,OP,2013,12
+70946,"RWE Clean Energy DCE Operations, LLC",58564,Frenchtown III Solar,F3NJ,NJ,PJM,Solar Photovoltaic,SUN,PV,7.9,7.9,(OP) Operating,OP,2013,12
 58527,Gettysburg Energy and Nutrient Rec Facility LLC,58565,Gettysburg Energy & Nutrient Rec Facilit,GENRF,PA,PJM,Other Waste Biomass,OBS,ST,3.3,2.5,(OS) Out of service and NOT expected to return to service in next calendar year,OS,2013,6
 56999,Western Massachusetts Electric Company,58568,Cottage Street Solar Facility,PV-3,MA,ISNE,Solar Photovoltaic,SUN,PV,3.2,3.2,(OP) Operating,OP,2014,5
 60842,"Paradise Solar Urban Renewal, LLC",58569,Paradise Solar Energy Center,1,NJ,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2011,3
@@ -16433,7 +16444,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 58581,"Lightning Dock Geothermal HI-01, LLC",58629,Lightning Dock Geothermal,PB02,NM,PNM,Geothermal,GEO,BT,1.0,0.4,(OP) Operating,OP,2013,12
 58581,"Lightning Dock Geothermal HI-01, LLC",58629,Lightning Dock Geothermal,PB03,NM,PNM,Geothermal,GEO,BT,1.0,0.4,(OP) Operating,OP,2013,12
 58581,"Lightning Dock Geothermal HI-01, LLC",58629,Lightning Dock Geothermal,PB04,NM,PNM,Geothermal,GEO,BT,1.0,0.4,(OP) Operating,OP,2013,12
-67192,"RWE Americas, LLC",58630,RP Wind,RPOH,OH,PJM,Onshore Wind Turbine,WND,WT,3.4,3.4,(OP) Operating,OP,2013,12
+70946,"RWE Clean Energy DCE Operations, LLC",58630,RP Wind,RPOH,OH,PJM,Onshore Wind Turbine,WND,WT,3.4,3.4,(OP) Operating,OP,2013,12
 57313,Tesla Inc.,58631,Queen Anne's County,1,MD,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2013,12
 57313,Tesla Inc.,58632,Actus Lend Lease DMAFB,1,AZ,TEPC,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2009,12
 57313,Tesla Inc.,58633,Monterey Regional Water Pollution Contro,1,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2010,12
@@ -16464,7 +16475,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 17650,Southern Power Co,58646,Stateline Solar,STL5,CA,CISO,Solar Photovoltaic,SUN,PV,37.9,38.0,(OP) Operating,OP,2016,4
 17650,Southern Power Co,58646,Stateline Solar,STL6,CA,CISO,Solar Photovoltaic,SUN,PV,37.9,38.0,(OP) Operating,OP,2016,6
 17650,Southern Power Co,58646,Stateline Solar,STL7,CA,CISO,Solar Photovoltaic,SUN,PV,37.9,38.0,(OP) Operating,OP,2016,7
-67192,"RWE Americas, LLC",58647,Port Richmond WWT Solar,1,NY,NYIS,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2015,7
+70946,"RWE Clean Energy DCE Operations, LLC",58647,Port Richmond WWT Solar,1,NY,NYIS,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2015,7
 63026,"Oppidum Renewables USA, LLC",58649,Montgomery Solar LLC,1,NC,DUK,Solar Photovoltaic,SUN,PV,20.0,20.0,(OP) Operating,OP,2015,12
 58598,"Mass Solar, LLC",58650,North Brookfield,PV1,MA,ISNE,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2014,6
 58596,ENI New Energy US Inc,58651,Kalaeloa Renewable Energy Park,KREP,HI,,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2014,1
@@ -16583,7 +16594,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 63479,Viresco Turtle Lake,58747,Viresco Turtle Lake,GEN1,WI,MISO,Other Waste Biomass,OBG,IC,1.6,1.6,(OP) Operating,OP,2013,9
 63479,Viresco Turtle Lake,58747,Viresco Turtle Lake,GEN2,WI,MISO,Other Waste Biomass,OBG,IC,1.6,1.6,(OP) Operating,OP,2013,9
 61012,AES Distributed Energy,58748,North Bay Solar 1,NBWT,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2013,8
-67192,"RWE Americas, LLC",58749,Tihonet Solar,TSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2014,5
+70946,"RWE Clean Energy DCE Operations, LLC",58749,Tihonet Solar,TSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2014,5
 61012,AES Distributed Energy,58750,Lancaster Dry Farm Ranch B,LDFRB,CA,CISO,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2014,11
 61012,AES Distributed Energy,58751,Rodeo Solar C2,RSC2,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2014,5
 61012,AES Distributed Energy,58752,Rodeo Solar D2,RSD2,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2014,5
@@ -16841,7 +16852,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 58824,City of Santa Rosa - (CA),58960,Laguna Water Reclamation Facility,S203,CA,CISO,Other Waste Biomass,OBG,IC,1.1,1.1,(OP) Operating,OP,2013,3
 57313,Tesla Inc.,58961,Oregon University System OIT Klamath Fal,PV,OR,PACW,Solar Photovoltaic,SUN,PV,1.7,1.7,(OP) Operating,OP,2014,1
 57313,Tesla Inc.,58963,Las Virgenes Municipal Water District,PV,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2014,2
-67192,"RWE Americas, LLC",58964,Technology Drive Solar,PV1,VT,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2014,9
+70946,"RWE Clean Energy DCE Operations, LLC",58964,Technology Drive Solar,PV1,VT,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2014,9
 12199,Montana-Dakota Utilities Co,58965,"Thunder Spirit Wind, LLC",2,ND,MISO,Onshore Wind Turbine,WND,WT,48.0,48.0,(OP) Operating,OP,2018,10
 12199,Montana-Dakota Utilities Co,58965,"Thunder Spirit Wind, LLC",THNDR,ND,MISO,Onshore Wind Turbine,WND,WT,107.5,107.5,(OP) Operating,OP,2015,12
 60025,Greenbacker Renewable Energy Corporation,58966,Fairfield Wind,T 1-6,MT,NWMT,Onshore Wind Turbine,WND,WT,10.0,10.0,(OP) Operating,OP,2014,5
@@ -17376,8 +17387,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 59217,"CBC Alternative Energy, LLC",59451,CBC Solar Energy Gen Fac Phase 2,PV2,NC,CPLE,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2013,12
 59218,East. Michigan Univ. Heating Plant,59452,East. Michigan Univ. Heating Plant,COGN2,MI,MISO,Natural Gas Fired Combustion Turbine,NG,GT,7.8,6.8,(OP) Operating,OP,2018,1
 59219,Albany Medical Center,59453,Albany Medical Ctr Cogen Plant,GTG1B,NY,NYIS,Natural Gas Fired Combustion Turbine,NG,GT,4.1,4.0,(OP) Operating,OP,2024,10
-67192,"RWE Americas, LLC",59454,Valencia Solar,VALEN,AZ,TEPC,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2013,6
-67192,"RWE Americas, LLC",59455,Tech Park Solar,TECHP,AZ,TEPC,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2012,12
+70946,"RWE Clean Energy DCE Operations, LLC",59454,Valencia Solar,VALEN,AZ,TEPC,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2013,6
+70946,"RWE Clean Energy DCE Operations, LLC",59455,Tech Park Solar,TECHP,AZ,TEPC,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2012,12
 59222,Qualcomm Incorporated,59458,W Plant,W-TG1,CA,CISO,Natural Gas Fired Combustion Turbine,NG,GT,4.6,4.0,(OP) Operating,OP,2005,7
 59223,"BFI Waste Systems of GA, LLC",59459,Hickory Ridge Landfill Solar Project,5088,GA,SEPA,Solar Photovoltaic,SUN,PV,0.6,0.6,(OP) Operating,OP,2011,9
 17650,Southern Power Co,59460,"Kay Wind, LLC",KNG1,OK,SPA,Onshore Wind Turbine,WND,WT,299.0,299.0,(OP) Operating,OP,2015,12
@@ -17540,7 +17551,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 59300,PNM Resources,59619,Cibola,CBLA,NM,PNM,Solar Photovoltaic,SUN,PV,7.6,7.6,(OP) Operating,OP,2015,2
 59358,"REUT Origination, LLC",59620,South Milford Solar Plant,SMS1,UT,PACE,Solar Photovoltaic,SUN,PV,2.9,2.9,(OP) Operating,OP,2015,3
 59871,"TX Jumbo Road Wind, LLC",59621,TX Jumbo Road Wind,JRWND,TX,ERCO,Onshore Wind Turbine,WND,WT,299.7,299.7,(OP) Operating,OP,2015,4
-67192,"RWE Americas, LLC",59622,Future Generation Wind,FGMA,MA,ISNE,Onshore Wind Turbine,WND,WT,8.0,7.9,(OP) Operating,OP,2016,8
+70946,"RWE Clean Energy DCE Operations, LLC",59622,Future Generation Wind,FGMA,MA,ISNE,Onshore Wind Turbine,WND,WT,8.0,7.9,(OP) Operating,OP,2016,8
 61012,AES Distributed Energy,59623,Clarkson Solar,CSPV,NY,NYIS,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2014,11
 58871,Citizens Enterprises Corporation,59624,Twiss Street Solar,PV1,MA,ISNE,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2015,1
 58871,Citizens Enterprises Corporation,59625,Chicopee River Solar,PV1,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2015,1
@@ -17977,7 +17988,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 63249,Terraform Arcadia,60026,Little Rock Pham Solar,PV1,CA,LDWP,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2015,12
 61012,AES Distributed Energy,60027,Adera Solar,ADERA,CA,CISO,Solar Photovoltaic,SUN,PV,20.0,19.0,(OP) Operating,OP,2015,12
 64994,SolRiver Capital LLC,60028,Shorthorn Holdings,PV1,SC,DUK,Solar Photovoltaic,SUN,PV,8.9,8.9,(OP) Operating,OP,2023,8
-67192,"RWE Americas, LLC",60029,CES VMT Solar,VMMD,MD,PJM,Solar Photovoltaic,SUN,PV,1.1,1.1,(OP) Operating,OP,2015,7
+70946,"RWE Clean Energy DCE Operations, LLC",60029,CES VMT Solar,VMMD,MD,PJM,Solar Photovoltaic,SUN,PV,1.1,1.1,(OP) Operating,OP,2015,7
 58468,Dominion Renewable Energy,60030,Pecan Solar,PECAN,NC,PJM,Solar Photovoltaic,SUN,PV,74.9,74.9,(OP) Operating,OP,2018,12
 59773,"SunE Solar XVI Lessor, LLC",60032,SunE Rochester,RCHTR,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2016,8
 61423,"California Flats Solar 130, LLC",60033,"CA Flats Solar 130, LLC",GEN01,CA,CISO,Solar Photovoltaic,SUN,PV,130.0,130.0,(OP) Operating,OP,2017,11
@@ -18145,7 +18156,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 59300,PNM Resources,60198,Rio Communities Solar Energy Center,RCSEC,NM,PNM,Solar Photovoltaic,SUN,PV,10.0,9.9,(OP) Operating,OP,2015,12
 59462,"Heelstone Energy Holdings, LLC",60199,"County Home Solar Center, LLC",CHSC1,NC,DUK,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2016,9
 61119,"SRE Utility Solar 1, LLC",60200,"Laurinburg Solar, LLC (Heelstone)",LAUR,NC,DUK,Solar Photovoltaic,SUN,PV,2.0,1.9,(OP) Operating,OP,2015,12
-67192,"RWE Americas, LLC",60201,CES Cherry Hill Solar,CHNJ,NJ,PJM,Solar Photovoltaic,SUN,PV,1.2,1.2,(OP) Operating,OP,2016,2
+70946,"RWE Clean Energy DCE Operations, LLC",60201,CES Cherry Hill Solar,CHNJ,NJ,PJM,Solar Photovoltaic,SUN,PV,1.2,1.2,(OP) Operating,OP,2016,2
 59977,Hemlock Solar LLC,60207,Hemlock Solar,HEMLK,NC,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2017,3
 65411,Deriva Energy,60208,"Long Farm 46 Solar, LLC",PV1,NC,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2016,2
 59978,HXNAir Solar One LLC,60209,HXNAir Solar One,HXNAI,NC,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2017,12
@@ -18229,7 +18240,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 56990,NJR Clean Energy Ventures Corporation,60267,Sharon Station,SHRN1,NJ,PJM,Solar Photovoltaic,SUN,PV,2.7,2.7,(OP) Operating,OP,2016,5
 67080,TC Energy,60270,Blue Cloud Wind Energy LLC,WT1,TX,SWPP,Onshore Wind Turbine,WND,WT,148.4,148.4,(OP) Operating,OP,2018,12
 65489,"Canyon Wind Project, LLC",60271,"Canyon Wind Project, LLC",WT1,TX,ERCO,Onshore Wind Turbine,WND,WT,308.8,308.8,(OP) Operating,OP,2024,1
-67192,"RWE Americas, LLC",60274,"CED Westfield Solar, LLC",WFMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2016,8
+70946,"RWE Clean Energy DCE Operations, LLC",60274,"CED Westfield Solar, LLC",WFMA,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2016,8
 60067,Westside Assets LLC,60275,Westside Solar Power PV1,WSPV1,CA,CISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2016,5
 60058,Hollingsworth & Vose Co West Groton,60276,West Groton CHP,G1,MA,ISNE,Natural Gas Fired Combustion Turbine,NG,GT,4.1,3.3,(OP) Operating,OP,2015,12
 60059,ZGlobal Inc,60277,Castor Solar,CASTR,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.5,(OA) Out of service but expected to return to service in next calendar year,OA,2016,4
@@ -18354,7 +18365,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 62093,Groton Fuel Cell 1 LLC,60392,Pfizer Groton Fuel Cell,MM-24,CT,ISNE,Other Natural Gas,NG,FC,2.8,2.8,(OP) Operating,OP,2016,10
 62093,Groton Fuel Cell 1 LLC,60392,Pfizer Groton Fuel Cell,MM-25,CT,ISNE,Other Natural Gas,NG,FC,2.8,2.8,(OP) Operating,OP,2016,10
 64994,SolRiver Capital LLC,60393,Warbler Holdings,PV1,NC,DUK,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2021,10
-67192,"RWE Americas, LLC",60394,Tamworth Holdings,PV1,NC,DUK,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2019,12
+70946,"RWE Clean Energy DCE Operations, LLC",60394,Tamworth Holdings,PV1,NC,DUK,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2019,12
 60190,"MC1 Solar Farm, LLC",60395,MC1 Solar,MC1PV,NC,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2016,8
 61060,Cypress Creek Renewables,60396,"St. Pauls Solar 1, LLC",FLS1,NC,DUK,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2017,4
 61060,Cypress Creek Renewables,60397,"Kennedy Solar, LLC",FLS1,NC,DUK,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2017,4
@@ -18651,7 +18662,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 60407,"Cimarron Bend Wind Project II, LLC",60688,"Cimarron Bend Wind Project II, LLC",1,KS,SWPP,Onshore Wind Turbine,WND,WT,200.0,200.0,(OP) Operating,OP,2017,3
 22500,"Evergy Kansas Central, Inc",60689,Western Plains Wind Farm,1,KS,SWPP,Onshore Wind Turbine,WND,WT,280.6,280.6,(OP) Operating,OP,2017,3
 60409,"Blue Summit Storage, LLC",60690,"Blue Summit Storage, LLC",WBSS,TX,ERCO,Batteries,MWH,BA,30.0,30.0,(OP) Operating,OP,2017,8
-67192,"RWE Americas, LLC",60691,Tanager Holdings,PV1,NC,CPLE,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2019,12
+70946,"RWE Clean Energy DCE Operations, LLC",60691,Tanager Holdings,PV1,NC,CPLE,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2019,12
 60970,SunShare Management,60694,WakeSun LLC,MLC27,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2017,1
 60970,SunShare Management,60694,WakeSun LLC,MLC28,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2017,1
 60970,SunShare Management,60694,WakeSun LLC,MLC29,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2017,1
@@ -19026,8 +19037,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67509,SunStrong Management,60993,"Darlington Solar, LLC",PV1,SC,CPLE,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2016,12
 60281,"Altus Power America Management, LLC",60994,French's Landfill PV,GEN1,NJ,PJM,Solar Photovoltaic,SUN,PV,5.1,5.0,(OP) Operating,OP,2014,10
 16609,San Diego Gas & Electric Co,60995,Ramona Solar Energy,1,CA,CISO,Solar Photovoltaic,SUN,PV,4.3,3.7,(OP) Operating,OP,2017,4
-67192,"RWE Americas, LLC",60996,Iron Horse Battery Storage Hybrid,BA1,AZ,TEPC,Batteries,MWH,BA,10.0,10.0,(OP) Operating,OP,2017,4
-67192,"RWE Americas, LLC",60996,Iron Horse Battery Storage Hybrid,PV1,AZ,TEPC,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2017,4
+70946,"RWE Clean Energy DCE Operations, LLC",60996,Iron Horse Battery Storage Hybrid,BA1,AZ,TEPC,Batteries,MWH,BA,10.0,10.0,(OP) Operating,OP,2017,4
+70946,"RWE Clean Energy DCE Operations, LLC",60996,Iron Horse Battery Storage Hybrid,PV1,AZ,TEPC,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2017,4
 64778,"Strata Manager, LLC",60997,Everett PV1,EVRT1,NC,PJM,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2019,12
 64778,"Strata Manager, LLC",60998,Underwood PV2,UNWD2,NC,PJM,Solar Photovoltaic,SUN,PV,16.0,16.0,(OP) Operating,OP,2020,10
 17650,Southern Power Co,60999,Reading Wind Project,READW,KS,SWPP,Onshore Wind Turbine,WND,WT,200.1,200.1,(OP) Operating,OP,2020,5
@@ -19661,7 +19672,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 60888,"GCL New Energy, Inc.",61496,Adams Solar Center,ADAMS,OR,PACW,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2018,7
 60888,"GCL New Energy, Inc.",61497,Elbe Solar Center,ELBE,OR,PACW,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2018,8
 61095,"Hampton Solar II, LLC",61498,Hampton Solar 2,HAM2,SC,SCEG,Solar Photovoltaic,SUN,PV,20.0,20.0,(OP) Operating,OP,2017,12
-67192,"RWE Americas, LLC",61499,CED Foster,FORI,RI,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2017,12
+70946,"RWE Clean Energy DCE Operations, LLC",61499,CED Foster,FORI,RI,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2017,12
 60571,"Onsite Partners, LLC",61500,Porter Way Community Solar Garden,PV1,MN,MISO,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2018,2
 61105,ABEC #2 LLC,61501,ABEC #2 dba West-Star Dairy,GEN1,CA,CISO,Other Waste Biomass,OBG,IC,1.0,1.0,(OP) Operating,OP,2018,2
 61106,ABEC #3 LLC,61502,ABEC #3 dba Lakeview Dairy,GEN1,CA,CISO,Other Waste Biomass,OBG,IC,1.0,1.0,(OP) Operating,OP,2018,2
@@ -19787,8 +19798,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 56990,NJR Clean Energy Ventures Corporation,61599,"New Road Solar, LLC",NEWRD,NJ,PJM,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2018,6
 56990,NJR Clean Energy Ventures Corporation,61600,Old Bridge Solar Farm,OLDBR,NJ,PJM,Solar Photovoltaic,SUN,PV,8.8,8.8,(OP) Operating,OP,2018,8
 56990,NJR Clean Energy Ventures Corporation,61601,Raritan Solar - 53 Highway,RARIT,NJ,PJM,Solar Photovoltaic,SUN,PV,8.4,8.4,(OP) Operating,OP,2018,5
-67192,"RWE Americas, LLC",61602,CED Chicopee Solar,CSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2017,7
-67192,"RWE Americas, LLC",61603,UMASS,UMASS,MA,ISNE,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2016,10
+70946,"RWE Clean Energy DCE Operations, LLC",61602,CED Chicopee Solar,CSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2017,7
+70946,"RWE Clean Energy DCE Operations, LLC",61603,UMASS,UMASS,MA,ISNE,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2016,10
 60571,"Onsite Partners, LLC",61604,Camden CSD Solar Array,1,NY,NYIS,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2017,12
 60571,"Onsite Partners, LLC",61605,San Luis Valley Solar Array,1,CO,PSCO,Solar Photovoltaic,SUN,PV,2.7,2.7,(OP) Operating,OP,2017,11
 60571,"Onsite Partners, LLC",61606,Vilas Solar Array,1,CO,PSCO,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2017,12
@@ -20997,7 +21008,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 56990,NJR Clean Energy Ventures Corporation,62680,Garfield Solar,GARFN,NJ,PJM,Solar Photovoltaic,SUN,PV,0.8,0.8,(OP) Operating,OP,2019,10
 56990,NJR Clean Energy Ventures Corporation,62680,Garfield Solar,GARFS,NJ,PJM,Solar Photovoltaic,SUN,PV,1.4,1.4,(OP) Operating,OP,2019,10
 56990,NJR Clean Energy Ventures Corporation,62680,Garfield Solar,GARMS,NJ,PJM,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2019,9
-67192,"RWE Americas, LLC",62681,CED Champaign Solar LLC,CSIL,IL,MISO,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2020,7
+70946,"RWE Clean Energy DCE Operations, LLC",62681,CED Champaign Solar LLC,CSIL,IL,MISO,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2020,7
 61204,"Today's Power, Inc.",62682,Noland Wastewater Treatment Plant Hybrid,FAYE1,AR,SWPP,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2019,7
 61204,"Today's Power, Inc.",62682,Noland Wastewater Treatment Plant Hybrid,FAYEB,AR,SWPP,Batteries,MWH,BA,6.0,6.0,(OP) Operating,OP,2019,7
 61204,"Today's Power, Inc.",62683,Westside Wastewater Treatment Plant Hybr,FAYW1,AR,SWPP,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2019,7
@@ -21012,8 +21023,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67509,SunStrong Management,62691,Shiloh Hwy Solar,PGR05,NC,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2017,12
 67509,SunStrong Management,62692,Sandy Solar,PGR04,NC,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2018,3
 67509,SunStrong Management,62693,Chowan Jehu Solar,PGR03,NC,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2018,2
-67192,"RWE Americas, LLC",62695,CED Northampton Solar LLC Hybrid,NSES,MA,ISNE,Batteries,MWH,BA,2.3,2.3,(OP) Operating,OP,2020,12
-67192,"RWE Americas, LLC",62695,CED Northampton Solar LLC Hybrid,NSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,4.3,4.3,(OP) Operating,OP,2019,12
+70946,"RWE Clean Energy DCE Operations, LLC",62695,CED Northampton Solar LLC Hybrid,NSES,MA,ISNE,Batteries,MWH,BA,2.3,2.3,(OP) Operating,OP,2020,12
+70946,"RWE Clean Energy DCE Operations, LLC",62695,CED Northampton Solar LLC Hybrid,NSMA,MA,ISNE,Solar Photovoltaic,SUN,PV,4.3,4.3,(OP) Operating,OP,2019,12
 60281,"Altus Power America Management, LLC",62696,FastSun 2 CSG,FS2,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2020,6
 62150,"2016 ESA Project Company, LLC",62697,Mission College Blvd. Fuel Cell,NTL3A,CA,CISO,Other Natural Gas,NG,FC,2.4,2.4,(OP) Operating,OP,2017,12
 62150,"2016 ESA Project Company, LLC",62697,Mission College Blvd. Fuel Cell,NTL3B,CA,CISO,Other Natural Gas,NG,FC,2.6,2.6,(OP) Operating,OP,2017,12
@@ -21227,8 +21238,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 6452,Florida Power & Light Co,62923,Union Springs Solar Center,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2020,12
 6452,Florida Power & Light Co,62924,Pelican Solar Center,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2021,3
 6452,Florida Power & Light Co,62925,Egret Solar Center,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2020,12
-62787,"Jackson Generation, LLC",62926,"Jackson Generation, LLC",01,IL,PJM,Natural Gas Fired Combined Cycle,NG,CS,644.3,587.0,(OP) Operating,OP,2022,5
-62787,"Jackson Generation, LLC",62926,"Jackson Generation, LLC",02,IL,PJM,Natural Gas Fired Combined Cycle,NG,CS,644.3,598.5,(OP) Operating,OP,2022,5
+62787,"Jackson Generation, LLC",62926,"Jackson Generation, LLC",01,IL,PJM,Natural Gas Fired Combined Cycle,NG,CS,644.3,591.9,(OP) Operating,OP,2022,5
+62787,"Jackson Generation, LLC",62926,"Jackson Generation, LLC",02,IL,PJM,Natural Gas Fired Combined Cycle,NG,CS,644.3,609.1,(OP) Operating,OP,2022,5
 62784,Kenyon Energy KS Solar 1 LLC,62931,City of Pratt Solar,PRATT,KS,SWPP,Solar Photovoltaic,SUN,PV,6.0,6.0,(OP) Operating,OP,2019,3
 62789,Oberon Solar IB,62932,Oberon IB,OBR1B,TX,ERCO,Solar Photovoltaic,SUN,PV,30.0,30.0,(OP) Operating,OP,2020,7
 62788,Oberon Solar IA,62933,Oberon IA,OBR1A,TX,ERCO,Solar Photovoltaic,SUN,PV,150.0,150.0,(OP) Operating,OP,2020,7
@@ -21831,7 +21842,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 65384,"Cartier Energy, LLC",63501,Montclair State University Cogen,ENG-2,NJ,PJM,Natural Gas Internal Combustion Engine,NG,IC,2.7,2.7,(OP) Operating,OP,2018,6
 24211,Tucson Electric Power Co,63502,Oso Grande Wind Farm,OGW24,NM,TEPC,Onshore Wind Turbine,WND,WT,33.8,33.8,(OP) Operating,OP,2021,5
 24211,Tucson Electric Power Co,63502,Oso Grande Wind Farm,OGW45,NM,TEPC,Onshore Wind Turbine,WND,WT,216.0,216.0,(OP) Operating,OP,2021,5
-67192,"RWE Americas, LLC",63503,Lakehurst Solar,LAKHS,NJ,PJM,Solar Photovoltaic,SUN,PV,9.6,9.6,(OP) Operating,OP,2020,3
+70946,"RWE Clean Energy DCE Operations, LLC",63503,Lakehurst Solar,LAKHS,NJ,PJM,Solar Photovoltaic,SUN,PV,9.6,9.6,(OP) Operating,OP,2020,3
 67192,"RWE Americas, LLC",63504,"Copper Mountain Solar 5, LLC",CM5-1,NV,NEVP,Solar Photovoltaic,SUN,PV,252.0,250.0,(OP) Operating,OP,2021,3
 63242,CBH Lessor LLC,63505,Cherry Blossom Solar LLC,CB,SC,CPLE,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2019,12
 15399,Avangrid Power LLC,63507,Bakeoven Solar,BOS1,OR,AVRN,Solar Photovoltaic,SUN,PV,60.0,60.0,(OP) Operating,OP,2023,11
@@ -21846,8 +21857,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 6455,"Duke Energy Florida, LLC",63517,Santa Fe Solar Power Plant,PV1,FL,FPC,Solar Photovoltaic,SUN,PV,74.9,74.9,(OP) Operating,OP,2021,3
 6455,"Duke Energy Florida, LLC",63518,Twin Rivers Solar Power Plant,PV1,FL,FPC,Solar Photovoltaic,SUN,PV,74.9,74.9,(OP) Operating,OP,2021,3
 64403,"Crane Solar Project, LLC",63519,Crane Solar Project,CRN1,TX,ERCO,Solar Photovoltaic,SUN,PV,150.0,150.0,(OP) Operating,OP,2020,7
-67192,"RWE Americas, LLC",63520,PA Solar Park II,PASP2,PA,PJM,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2020,1
-67192,"RWE Americas, LLC",63521,CED Mason City Wind,MCW1,IA,MISO,Onshore Wind Turbine,WND,WT,7.5,7.9,(OP) Operating,OP,2020,5
+70946,"RWE Clean Energy DCE Operations, LLC",63520,PA Solar Park II,PASP2,PA,PJM,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2020,1
+70946,"RWE Clean Energy DCE Operations, LLC",63521,CED Mason City Wind,MCW1,IA,MISO,Onshore Wind Turbine,WND,WT,7.5,7.9,(OP) Operating,OP,2020,5
 67192,"RWE Americas, LLC",63522,Hickory Park Solar Hybrid,HPBAT,GA,SOCO,Batteries,MWH,BA,40.0,40.0,(OP) Operating,OP,2022,6
 67192,"RWE Americas, LLC",63522,Hickory Park Solar Hybrid,HPRK,GA,SOCO,Solar Photovoltaic,SUN,PV,195.5,195.5,(OP) Operating,OP,2022,6
 61944,MN8 Energy LLC,63523,Spruce - WCMD - Rubble II,GEN1,MD,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2015,11
@@ -22074,8 +22085,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 16604,City of San Antonio - (TX),63688,Topaz Generating,CTG-8,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,GT,60.5,44.5,(OP) Operating,OP,2021,8
 16604,City of San Antonio - (TX),63688,Topaz Generating,CTG-9,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,GT,60.5,44.5,(OP) Operating,OP,2021,10
 16604,City of San Antonio - (TX),63688,Topaz Generating,CTG10,TX,ERCO,Natural Gas Fired Combustion Turbine,NG,GT,60.5,44.5,(OP) Operating,OP,2021,8
-67192,"RWE Americas, LLC",63689,Red Lake Falls Community Hybrid,RLFS,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2020,12
-67192,"RWE Americas, LLC",63689,Red Lake Falls Community Hybrid,RLFW,MN,MISO,Onshore Wind Turbine,WND,WT,4.6,4.6,(OP) Operating,OP,2020,12
+70946,"RWE Clean Energy DCE Operations, LLC",63689,Red Lake Falls Community Hybrid,RLFS,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2020,12
+70946,"RWE Clean Energy DCE Operations, LLC",63689,Red Lake Falls Community Hybrid,RLFW,MN,MISO,Onshore Wind Turbine,WND,WT,4.6,4.6,(OP) Operating,OP,2020,12
 58871,Citizens Enterprises Corporation,63690,Oak Street Solar,PV1,MA,ISNE,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2019,12
 64994,SolRiver Capital LLC,63691,"Hunker Solar River, LLC",13502,PA,PJM,Solar Photovoltaic,SUN,PV,3.3,3.3,(OP) Operating,OP,2021,8
 13683,North Carolina El Member Corp,63692,"PG Solar, LLC",13504,NC,CPLE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2020,11
@@ -22134,7 +22145,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61944,MN8 Energy LLC,63727,Slate Hybrid,SLSVC,CA,CISO,Solar Photovoltaic,SUN,PV,93.0,93.0,(OP) Operating,OP,2022,2
 63420,"Taos Mesa Energy Facility, LLC",63728,Taos Mesa Energy Facility Hybrid,BESS,NM,PNM,Batteries,MWH,BA,12.5,12.5,(OP) Operating,OP,2022,11
 63420,"Taos Mesa Energy Facility, LLC",63728,Taos Mesa Energy Facility Hybrid,TMEF1,NM,PNM,Solar Photovoltaic,SUN,PV,15.0,15.0,(OP) Operating,OP,2022,11
-67192,"RWE Americas, LLC",63729,CES Marbletown Solar,MT1,NY,NYIS,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2021,3
+70946,"RWE Clean Energy DCE Operations, LLC",63729,CES Marbletown Solar,MT1,NY,NYIS,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2021,3
 63427,"Neptune Energy Center, LLC",63731,Neptune Energy Center Hybrid,NT125,CO,PSCO,Batteries,MWH,BA,125.0,125.0,(OP) Operating,OP,2023,6
 63427,"Neptune Energy Center, LLC",63731,Neptune Energy Center Hybrid,NT325,CO,PSCO,Solar Photovoltaic,SUN,PV,325.0,325.0,(OP) Operating,OP,2023,6
 61677,Sol Systems,63732,"ESA Buies Creek, LLC",11630,NC,CPLE,Solar Photovoltaic,SUN,PV,2.8,2.8,(OP) Operating,OP,2020,10
@@ -22564,6 +22575,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 63784,"Azure Sky Wind Project, LLC",64164,"Azure Sky Wind Project, LLC Hybrid",ASWWT,TX,ERCO,Onshore Wind Turbine,WND,WT,350.2,350.2,(OP) Operating,OP,2024,8
 56201,Engie North America,64165,Priddy Wind Project,WTG1,TX,ERCO,Onshore Wind Turbine,WND,WT,302.4,302.4,(OP) Operating,OP,2022,1
 63792,Hornet Solar LLC,64167,Hornet Solar,GEN,NC,DUK,Solar Photovoltaic,SUN,PV,73.0,73.0,(OP) Operating,OP,2026,10
+63793,Bear Branch Solar LLC,64168,Bear Branch Solar,GEN,NC,DUK,Solar Photovoltaic,SUN,PV,34.5,34.5,(OP) Operating,OP,2026,11
 63794,"Albemarle Beach Solar, LLC",64169,Albemarle Beach Solar,BEACH,NC,PJM,Solar Photovoltaic,SUN,PV,130.2,140.0,(OP) Operating,OP,2020,12
 61012,AES Distributed Energy,64170,"BWC Muddy Brook, LLC Hybrid",MBES,MA,ISNE,Batteries,MWH,BA,0.9,0.9,(OP) Operating,OP,2021,9
 61012,AES Distributed Energy,64170,"BWC Muddy Brook, LLC Hybrid",MBPV,MA,ISNE,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2021,9
@@ -22572,8 +22584,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61060,Cypress Creek Renewables,64174,Big Boy,1303,NC,DUK,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2014,12
 61060,Cypress Creek Renewables,64175,Beth,1302,NC,DUK,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2014,12
 61060,Cypress Creek Renewables,64176,Charlie,1304,NC,DUK,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2014,12
-67192,"RWE Americas, LLC",64177,CED Manchester Wind,MANW,IA,MISO,Onshore Wind Turbine,WND,WT,7.9,7.9,(OP) Operating,OP,2022,4
-67192,"RWE Americas, LLC",64178,CED Centerville Wind,CENTW,IA,MISO,Onshore Wind Turbine,WND,WT,7.9,7.9,(OP) Operating,OP,2021,12
+70946,"RWE Clean Energy DCE Operations, LLC",64177,CED Manchester Wind,MANW,IA,MISO,Onshore Wind Turbine,WND,WT,7.9,7.9,(OP) Operating,OP,2022,4
+70946,"RWE Clean Energy DCE Operations, LLC",64178,CED Centerville Wind,CENTW,IA,MISO,Onshore Wind Turbine,WND,WT,7.9,7.9,(OP) Operating,OP,2021,12
 62856,"Forefront Power, LLC",64179,IA - City of Ames - Airport Road,17000,IA,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2020,12
 62856,"Forefront Power, LLC",64180,MD - CS - Potomac Edison Co - GA29 TPE,19002,MD,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2021,1
 61012,AES Distributed Energy,64182,"BWC Lake Lashaway, LLC Hybrid",DRAES,MA,ISNE,Batteries,MWH,BA,3.7,3.7,(OP) Operating,OP,2021,5
@@ -22848,8 +22860,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 64093,White Plains Hospital Medical Center,64440,White Plains Hospital Medical Center,ENGN6,NY,NYIS,Petroleum Liquids,DFO,IC,1.0,1.0,(SB) Standby/Backup: available for service but not normally used,SB,2021,1
 64093,White Plains Hospital Medical Center,64440,White Plains Hospital Medical Center,ENGN7,NY,NYIS,Petroleum Liquids,DFO,IC,1.8,1.8,(SB) Standby/Backup: available for service but not normally used,SB,2022,11
 60025,Greenbacker Renewable Energy Corporation,64441,Valencia 3,266,CA,IID,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2021,4
-67192,"RWE Americas, LLC",64442,Mt Pleasant Community Center,MPES,NY,NYIS,Batteries,MWH,BA,0.7,0.7,(OP) Operating,OP,2022,11
-67192,"RWE Americas, LLC",64442,Mt Pleasant Community Center,MPPV,NY,NYIS,Solar Photovoltaic,SUN,PV,0.5,0.5,(OP) Operating,OP,2022,11
+70946,"RWE Clean Energy DCE Operations, LLC",64442,Mt Pleasant Community Center,MPES,NY,NYIS,Batteries,MWH,BA,0.7,0.7,(OP) Operating,OP,2022,11
+70946,"RWE Clean Energy DCE Operations, LLC",64442,Mt Pleasant Community Center,MPPV,NY,NYIS,Solar Photovoltaic,SUN,PV,0.5,0.5,(OP) Operating,OP,2022,11
 62627,Cardinal Renewables,64443,Golden Solar,GOLD,VT,ISNE,Solar Photovoltaic,SUN,PV,2.2,2.2,(OP) Operating,OP,2021,11
 61204,"Today's Power, Inc.",64444,City of Paris Solar,PARIS,AR,SWPP,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2020,6
 57313,Tesla Inc.,64445,"County of Dutchess, NY (Airport)",PV1,NY,NYIS,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2020,1
@@ -22910,7 +22922,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 6395,Flathead Electric Coop Inc,64505,Flathead Landfill to Gas Energy Facility,LFGE1,MT,BPAT,Landfill Gas,LFG,IC,1.6,1.6,(OP) Operating,OP,2009,6
 6395,Flathead Electric Coop Inc,64505,Flathead Landfill to Gas Energy Facility,LFGE2,MT,BPAT,Landfill Gas,LFG,IC,1.6,1.6,(OP) Operating,OP,2023,10
 64148,Cokato Holdco LLC,64506,Cokato CSG,COK,MN,MISO,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2021,8
-64084,OE_TN1,64507,OETN1,OETN1,TN,TVA,Solar Photovoltaic,SUN,PV,100.0,108.0,(OP) Operating,OP,2023,3
+59380,"Enel Green Power NA, Inc.",64507,OETN1,OETN1,TN,TVA,Solar Photovoltaic,SUN,PV,100.0,108.0,(OP) Operating,OP,2023,3
 13683,North Carolina El Member Corp,64508,Hall Solar Energy Storage,BAT1,NC,CPLE,Batteries,MWH,BA,2.5,2.5,(OP) Operating,OP,2022,1
 13683,North Carolina El Member Corp,64508,Hall Solar Energy Storage,SOL1,NC,CPLE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2022,1
 13683,North Carolina El Member Corp,64509,South River H4 Solar Energy Storage,BAT1,NC,CPLE,Batteries,MWH,BA,0.6,0.6,(OP) Operating,OP,2023,3
@@ -23115,7 +23127,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 64282,"LeConte Energy Storage, LLC",64701,LeConte Energy Storage,LCES,CA,CISO,Batteries,MWH,BA,125.0,125.0,(OP) Operating,OP,2022,9
 67509,SunStrong Management,64702,"Stanly Solar, LLC",PGR32,NC,DUK,Solar Photovoltaic,SUN,PV,50.0,50.0,(OP) Operating,OP,2022,8
 67880,"SREOG Partnership 1, LLC",64704,Lincoln ME 1,LIN1,ME,ISNE,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2024,12
-67192,"RWE Americas, LLC",64705,Fairhaven MA 2,FHAF,MA,ISNE,Solar Photovoltaic,SUN,PV,2.9,2.9,(OP) Operating,OP,2021,9
+70946,"RWE Clean Energy DCE Operations, LLC",64705,Fairhaven MA 2,FHAF,MA,ISNE,Solar Photovoltaic,SUN,PV,2.9,2.9,(OP) Operating,OP,2021,9
 62836,Navisun LLC,64706,Acushnet MA 1,ACNT1,MA,ISNE,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2023,12
 62836,Navisun LLC,64707,Acushnet MA 2 (CSG),ACNT2,MA,ISNE,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2024,3
 63359,"REA Investments, LLC",64708,"Santee Solar Partners, LLC",C1BDN,MN,PJM,Solar Photovoltaic,SUN,PV,3.3,3.3,(OP) Operating,OP,2021,4
@@ -23638,7 +23650,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 64457,"VCP Realty, LLC",65046,FedEx Middletown,VCP15,CT,ISNE,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2024,11
 64458,"Enfield Solar One, LLC",65047,Enfield Solar One,VCP07,CT,ISNE,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2024,4
 64468,Hubbard Wind LLC,65048,Hubbard Wind,HW001,TX,ERCO,Onshore Wind Turbine,WND,WT,300.0,300.0,(OP) Operating,OP,2021,11
-67786,Naturgy Solar Operation USA LLC,65050,Mark Center Solar,MRC1,OH,PJM,Solar Photovoltaic,SUN,PV,94.0,94.0,(OP) Operating,OP,2026,9
+70924,"Mark Center Solar Project, LLC",65050,Mark Center Solar,MRC1,OH,PJM,Solar Photovoltaic,SUN,PV,94.0,94.0,(OP) Operating,OP,2026,9
 68048,"IPX Power USA, LLC",65053,Blythe Mesa Solar II,BMSES,CA,CISO,Batteries,MWH,BA,112.0,112.0,(OP) Operating,OP,2022,12
 68048,"IPX Power USA, LLC",65053,Blythe Mesa Solar II,IPBMS,CA,CISO,Solar Photovoltaic,SUN,PV,223.6,223.6,(OP) Operating,OP,2022,12
 64470,"71CFR WHAM8 Solar, LLC",65054,71 Charlotte Furnace Rd Hybrid(CSG),71CBA,MA,ISNE,Batteries,MWH,BA,1.0,1.0,(OP) Operating,OP,2021,12
@@ -23717,9 +23729,9 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 64524,"East Windsor Solar Two, LLC",65149,East Windsor Solar Two,VCP05,CT,ISNE,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2025,9
 64520,"Energix Aditya, LLC",65151,"Energix Aditya, LLC",ENX13,VA,PJM,Solar Photovoltaic,SUN,PV,11.5,11.5,(OP) Operating,OP,2023,8
 58135,Ecos Energy LLC,65152,Clinton Solar,CLINT,CT,ISNE,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2021,5
-67192,"RWE Americas, LLC",65153,UMass PV Lot 49,U49PV,MA,ISNE,Solar Photovoltaic,SUN,PV,0.8,0.9,(OP) Operating,OP,2022,6
-67192,"RWE Americas, LLC",65154,UMass PV Lot 22,U22ES,MA,ISNE,Batteries,MWH,BA,2.0,2.0,(OP) Operating,OP,2022,9
-67192,"RWE Americas, LLC",65154,UMass PV Lot 22,U22PV,MA,ISNE,Solar Photovoltaic,SUN,PV,2.1,2.1,(OP) Operating,OP,2022,9
+70946,"RWE Clean Energy DCE Operations, LLC",65153,UMass PV Lot 49,U49PV,MA,ISNE,Solar Photovoltaic,SUN,PV,0.8,0.9,(OP) Operating,OP,2022,6
+70946,"RWE Clean Energy DCE Operations, LLC",65154,UMass PV Lot 22,U22ES,MA,ISNE,Batteries,MWH,BA,2.0,2.0,(OP) Operating,OP,2022,9
+70946,"RWE Clean Energy DCE Operations, LLC",65154,UMass PV Lot 22,U22PV,MA,ISNE,Solar Photovoltaic,SUN,PV,2.1,2.1,(OP) Operating,OP,2022,9
 64526,ASA DeKalb NY Solar II LLC,65155,ASA DeKalb NY Solar II LLC,DEK2,NY,NYIS,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2023,12
 64527,ASA DeKalb NY Solar I LLC,65156,ASA DeKalb NY Solar I LLC,DEK1,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2023,12
 64529,ASA Gouverneur NY Solar I LLC,65157,ASA Gouverneur NY Solar I LLC,GOV1,NY,NYIS,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2024,6
@@ -23781,8 +23793,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61012,AES Distributed Energy,65217,South Goshen Community Solar,BESS,NY,NYIS,Batteries,MWH,BA,4.5,4.5,(OP) Operating,OP,2021,9
 61012,AES Distributed Energy,65217,South Goshen Community Solar,SGOSH,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2021,9
 64542,"Caden Energix Endless Caverns, LLC",65219,"Caden Energix Endless Caverns, LLC",ENX16,VA,PJM,Solar Photovoltaic,SUN,PV,31.4,31.4,(OP) Operating,OP,2023,12
-67192,"RWE Americas, LLC",65220,Pleasant Hill Solar,PHSPV,VA,PJM,Solar Photovoltaic,SUN,PV,20.0,20.0,(OP) Operating,OP,2023,6
-67192,"RWE Americas, LLC",65221,Watlington Solar,WSPV,VA,PJM,Solar Photovoltaic,SUN,PV,20.0,20.0,(OP) Operating,OP,2023,3
+70946,"RWE Clean Energy DCE Operations, LLC",65220,Pleasant Hill Solar,PHSPV,VA,PJM,Solar Photovoltaic,SUN,PV,20.0,20.0,(OP) Operating,OP,2023,6
+70946,"RWE Clean Energy DCE Operations, LLC",65221,Watlington Solar,WSPV,VA,PJM,Solar Photovoltaic,SUN,PV,20.0,20.0,(OP) Operating,OP,2023,3
 63244,"KSI II Consolidated, LLC",65222,County Road 17 (CSG),AFTON,NY,NYIS,Solar Photovoltaic,SUN,PV,3.3,3.3,(OP) Operating,OP,2022,4
 64549,Phare Garden LLC,65223,Phare Garden,CGS,MN,MISO,Solar Photovoltaic,SUN,PV,0.9,0.9,(OP) Operating,OP,2023,12
 64548,"Apple Grove Solar, LLC",65224,"Apple Grove Solar, LLC",ENX15,VA,PJM,Solar Photovoltaic,SUN,PV,18.6,18.6,(OP) Operating,OP,2023,12
@@ -24662,6 +24674,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 6452,Florida Power & Light Co,65867,Sparkleberry,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,3
 6452,Florida Power & Light Co,65868,Prairie Creek FL,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,1
 6452,Florida Power & Light Co,65869,White Tail,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,1
+6452,Florida Power & Light Co,65869,White Tail,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,65871,Caloosahatchee,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,1
 6452,Florida Power & Light Co,65872,Monarch,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,1
 6452,Florida Power & Light Co,65873,Turnpike,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,1
@@ -24673,6 +24686,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 6452,Florida Power & Light Co,65879,Pecan Tree,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,3
 6452,Florida Power & Light Co,65882,Terrill Creek,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,1
 6452,Florida Power & Light Co,65883,North Orange,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,4
+6452,Florida Power & Light Co,65883,North Orange,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,12
 6452,Florida Power & Light Co,65885,Boardwalk,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,1
 6452,Florida Power & Light Co,65886,Tenmile Creek,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
 6452,Florida Power & Light Co,65886,Tenmile Creek,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,12
@@ -24693,6 +24707,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 6452,Florida Power & Light Co,65906,Long Creek,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
 6452,Florida Power & Light Co,65907,Georges Lake,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,11
 6452,Florida Power & Light Co,65908,Norton Creek,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,11
+6452,Florida Power & Light Co,65908,Norton Creek,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,65909,Hendry Isles,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,11
 6452,Florida Power & Light Co,65910,Wild Quail,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,3
 6452,Florida Power & Light Co,65911,Mitchell Creek,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,11
@@ -24702,12 +24717,15 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 6452,Florida Power & Light Co,65915,Hog Bay,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
 6452,Florida Power & Light Co,65916,Fox Trail,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
 6452,Florida Power & Light Co,65917,Thomas Creek,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
+6452,Florida Power & Light Co,65917,Thomas Creek,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,65918,Green Pasture,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
 6452,Florida Power & Light Co,65919,Fawn,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
+6452,Florida Power & Light Co,65919,Fawn,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,65920,Buttonwood,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,11
 6452,Florida Power & Light Co,65921,Honeybell,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,11
 6452,Florida Power & Light Co,65922,Holopaw,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
 6452,Florida Power & Light Co,65924,Nature Trail,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,3
+6452,Florida Power & Light Co,65924,Nature Trail,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,65925,Orchard,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,1
 6452,Florida Power & Light Co,65926,Hawthorne Creek,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,3
 6452,Florida Power & Light Co,65927,Fourmile Creek,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,3
@@ -25128,6 +25146,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 65468,NY USLE Oswego SR104 LLC,66387,Oswego,NECA,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2023,9
 65469,NY USLE Rome Rome-Oriskany LLC,66388,NY USLE Rome-Oriskany,NECA,NY,NYIS,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2023,7
 65458,"Cereal City Solar, LLC",66389,"Cereal City Solar, LLC",CCSPV,MI,MISO,Solar Photovoltaic,SUN,PV,100.0,100.0,(OP) Operating,OP,2023,12
+67466,"Nexus Renewable Power, LLC",66390,MRG Goody Solar Project Hybrid,GDYES,TX,ERCO,Batteries,MWH,BA,50.4,50.4,(OP) Operating,OP,2026,11
+67466,"Nexus Renewable Power, LLC",66390,MRG Goody Solar Project Hybrid,GDYPV,TX,ERCO,Solar Photovoltaic,SUN,PV,170.8,170.8,(OP) Operating,OP,2026,11
 65356,Jax LNG,66392,Jax LNG,1110,FL,JEA,Natural Gas Internal Combustion Engine,NG,IC,2.5,2.5,(OP) Operating,OP,2018,10
 65356,Jax LNG,66392,Jax LNG,1120,FL,JEA,Natural Gas Internal Combustion Engine,NG,IC,2.5,2.5,(OP) Operating,OP,2018,10
 65356,Jax LNG,66392,Jax LNG,1130,FL,JEA,Natural Gas Internal Combustion Engine,NG,IC,2.5,2.5,(OP) Operating,OP,2018,10
@@ -25290,6 +25310,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 68053,Modal Power LLC,66542,Bulldog Solar LLC,PGR37,GA,SOCO,Solar Photovoltaic,SUN,PV,80.0,80.0,(OP) Operating,OP,2023,5
 68053,Modal Power LLC,66543,Cane Creek,PGRCC,MS,SOCO,Solar Photovoltaic,SUN,PV,78.5,78.5,(OP) Operating,OP,2024,4
 68053,Modal Power LLC,66544,Moonshot,PGRMS,MS,SOCO,Solar Photovoltaic,SUN,PV,78.5,78.5,(OP) Operating,OP,2024,11
+65588,Mammoth South LLC,66545,Mammoth South Solar Project,MMTHS,IN,PJM,Solar Photovoltaic,SUN,PV,300.0,300.0,(OP) Operating,OP,2026,11
+65587,Mammoth Central LLC,66546,Mammoth Central Solar Project,MMTHC,IN,PJM,Solar Photovoltaic,SUN,PV,300.0,300.0,(OP) Operating,OP,2026,11
 64449,"Texas Microgrid, LLC",66549,HEB00063,H0631,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2017,6
 64449,"Texas Microgrid, LLC",66549,HEB00063,H0632,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2017,6
 64449,"Texas Microgrid, LLC",66549,HEB00063,H0633,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2017,6
@@ -25300,6 +25322,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 64449,"Texas Microgrid, LLC",66550,HEB00069,H0694,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2017,11
 6455,"Duke Energy Florida, LLC",66553,Winquepin Renewable Energy Center,PV1,FL,FPC,Solar Photovoltaic,SUN,PV,74.9,74.9,(OP) Operating,OP,2024,3
 65595,"Wolverine Solar, LLC",66554,Wolverine Solar,22222,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2023,11
+62842,"Lightsource Renewable Energy Asset Management, LLC",66559,Jones City 1 Solar,TXJC1,TX,ERCO,Solar Photovoltaic,SUN,PV,215.0,215.0,(OP) Operating,OP,2026,11
 65601,Wheatridge East Wind LLC,66560,Wheatridge East Wind,WREW,OR,BPAT,Onshore Wind Turbine,WND,WT,200.0,200.0,(OP) Operating,OP,2025,6
 64449,"Texas Microgrid, LLC",66561,BUC00040,B0401,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2017,7
 64449,"Texas Microgrid, LLC",66561,BUC00040,B0402,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2017,7
@@ -25693,14 +25716,14 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 65785,"Luminace Sunbeam Development Holdings, LLC",66834,ME Novel Lighthouse - Front St. Solar CS,FRONT,ME,ISNE,Solar Photovoltaic,SUN,PV,3.2,3.2,(OP) Operating,OP,2023,5
 64872,"Distributed Solar Development, LLC",66835,Lightstar Renewables - Project 1004,P4453,NY,NYIS,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2022,11
 64872,"Distributed Solar Development, LLC",66836,Source Power II - Taft CSG,P5567,NY,NYIS,Solar Photovoltaic,SUN,PV,3.7,3.7,(OP) Operating,OP,2023,10
-65777,Urban Grid Solar,66837,Alton Post Office Solar,ALPT1,VA,PJM,Solar Photovoltaic,SUN,PV,75.0,75.0,(OP) Operating,OP,2024,12
-65777,Urban Grid Solar,66838,Aspen Road Solar,ASPR1,PA,PJM,Solar Photovoltaic,SUN,PV,100.1,100.1,(OP) Operating,OP,2025,2
-65777,Urban Grid Solar,66839,Crystal Hill Solar,CRYH1,VA,PJM,Solar Photovoltaic,SUN,PV,64.7,64.7,(OP) Operating,OP,2023,12
-65777,Urban Grid Solar,66840,Egypt Road Solar,EGYR1,MD,PJM,Solar Photovoltaic,SUN,PV,51.1,51.1,(OP) Operating,OP,2025,12
-65777,Urban Grid Solar,66841,Foxglove Solar,FOXG1,VA,PJM,Solar Photovoltaic,SUN,PV,75.0,75.0,(OP) Operating,OP,2024,10
-65777,Urban Grid Solar,66842,Jones Farm Solar,JONF1,MD,PJM,Solar Photovoltaic,SUN,PV,64.0,64.0,(OP) Operating,OP,2025,6
-65777,Urban Grid Solar,66843,Morgnec Solar,MORG1,MD,PJM,Solar Photovoltaic,SUN,PV,55.8,55.8,(OP) Operating,OP,2026,8
-65777,Urban Grid Solar,66844,Spring Grove Solar 2,SPRG2,VA,PJM,Solar Photovoltaic,SUN,PV,150.0,150.0,(OP) Operating,OP,2025,12
+65777,"Panthera Grid Partners, LLC",66837,Alton Post Office Solar,ALPT1,VA,PJM,Solar Photovoltaic,SUN,PV,75.0,75.0,(OP) Operating,OP,2024,12
+65777,"Panthera Grid Partners, LLC",66838,Aspen Road Solar,ASPR1,PA,PJM,Solar Photovoltaic,SUN,PV,100.1,100.1,(OP) Operating,OP,2025,2
+65777,"Panthera Grid Partners, LLC",66839,Crystal Hill Solar,CRYH1,VA,PJM,Solar Photovoltaic,SUN,PV,64.7,64.7,(OP) Operating,OP,2023,12
+65777,"Panthera Grid Partners, LLC",66840,Egypt Road Solar,EGYR1,MD,PJM,Solar Photovoltaic,SUN,PV,51.1,51.1,(OP) Operating,OP,2025,12
+65777,"Panthera Grid Partners, LLC",66841,Foxglove Solar,FOXG1,VA,PJM,Solar Photovoltaic,SUN,PV,75.0,75.0,(OP) Operating,OP,2024,10
+65777,"Panthera Grid Partners, LLC",66842,Jones Farm Solar,JONF1,MD,PJM,Solar Photovoltaic,SUN,PV,64.0,64.0,(OP) Operating,OP,2025,6
+65777,"Panthera Grid Partners, LLC",66843,Morgnec Solar,MORG1,MD,PJM,Solar Photovoltaic,SUN,PV,55.8,55.8,(OP) Operating,OP,2026,8
+65777,"Panthera Grid Partners, LLC",66844,Spring Grove Solar 2,SPRG2,VA,PJM,Solar Photovoltaic,SUN,PV,150.0,150.0,(OP) Operating,OP,2025,12
 56990,NJR Clean Energy Ventures Corporation,66845,Old Bridge Global Landfill CSG,OBGLD,NJ,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2023,10
 63991,"DG New York CS, LLC",66846,Jogee Road Solar,JOGEE,NY,NYIS,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2022,7
 64292,"Revity Management, LLC",66855,Robin Hollow Solar,RSH40,RI,ISNE,Solar Photovoltaic,SUN,PV,40.7,40.6,(OP) Operating,OP,2023,12
@@ -25736,6 +25759,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 63137,Idemitsu Renewables,66890,"SF Azalea, LLC",AZAL,CA,CISO,Solar Photovoltaic,SUN,PV,60.0,60.0,(OP) Operating,OP,2025,12
 63137,Idemitsu Renewables,66890,"SF Azalea, LLC",AZALB,CA,CISO,Batteries,MWH,BA,38.0,38.0,(OP) Operating,OP,2025,12
 65813,"CES Electron Farm One, LLC",66892,Conflitti Solar,CNFTI,CA,CISO,Solar Photovoltaic,SUN,PV,4.4,4.4,(OP) Operating,OP,2026,1
+62842,"Lightsource Renewable Energy Asset Management, LLC",66893,Jones City 2 Solar,TXJC2,TX,ERCO,Solar Photovoltaic,SUN,PV,185.0,185.0,(OP) Operating,OP,2026,11
 65815,Sunraycer Assets I LLC,66897,"Midpoint Solar, LLC",MIDBA,TX,ERCO,Batteries,MWH,BA,50.0,50.0,(OP) Operating,OP,2026,6
 65815,Sunraycer Assets I LLC,66897,"Midpoint Solar, LLC",MIDPV,TX,ERCO,Solar Photovoltaic,SUN,PV,97.5,97.5,(OP) Operating,OP,2026,3
 12796,Monongahela Power Co,66898,Fort Martin Solar,FTMS,WV,PJM,Solar Photovoltaic,SUN,PV,18.9,18.9,(OP) Operating,OP,2024,1
@@ -25845,7 +25869,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 62759,Geronimo Power,67019,"Copperhead Solar, LLC",CHSLR,TX,ERCO,Solar Photovoltaic,SUN,PV,150.0,150.0,(OP) Operating,OP,2024,9
 62759,Geronimo Power,67019,"Copperhead Solar, LLC",CHSTG,TX,ERCO,Batteries,MWH,BA,100.0,100.0,(OP) Operating,OP,2024,9
 65937,"CPV Stagecoach Solar, LLC",67021,CPV Stagecoach Solar,SC1,GA,SOCO,Solar Photovoltaic,SUN,PV,80.0,80.0,(OP) Operating,OP,2024,5
-65936,"CPV Backbone Solar, LLC",67022,CPV Backbone Solar,BB1,MD,PJM,Solar Photovoltaic,SUN,PV,175.0,161.1,(OP) Operating,OP,2025,12
+65936,"CPV Backbone Solar, LLC",67022,CPV Backbone Solar,BB1,MD,PJM,Solar Photovoltaic,SUN,PV,175.0,175.0,(OP) Operating,OP,2025,12
 65914,"Elawan Dileo Solar, LLC",67023,Dileo Solar,DILEO,TX,ERCO,Solar Photovoltaic,SUN,PV,71.4,71.4,(OP) Operating,OP,2023,12
 65915,"Elawan Pitts Dudik Solar, LLC",67024,Pitts Dudik Solar,PTSDK,TX,ERCO,Solar Photovoltaic,SUN,PV,49.6,49.6,(OP) Operating,OP,2023,11
 22500,"Evergy Kansas Central, Inc",67025,Osawatomie Solar,PV,KS,SWPP,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2024,12
@@ -26098,6 +26122,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66147,"FFP NY Goshen Project1, LLC",67281,FFP - NY Urbanski,5653B,NY,NYIS,Batteries,MWH,BA,4.0,4.0,(OP) Operating,OP,2024,5
 66148,"FFP NY Goshen Project2, LLC",67282,FFP - NY Varano,5654,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,4
 66148,"FFP NY Goshen Project2, LLC",67282,FFP - NY Varano,5654B,NY,NYIS,Batteries,MWH,BA,5.0,5.0,(OP) Operating,OP,2024,5
+66149,"Magic Mountain Parkway Solar Project 2023, LLC",67283,Six Flags Magic Mountain,6569,CA,CISO,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2026,10
+66149,"Magic Mountain Parkway Solar Project 2023, LLC",67283,Six Flags Magic Mountain,6569B,CA,CISO,Batteries,MWH,BA,2.0,2.0,(OP) Operating,OP,2026,10
 59380,"Enel Green Power NA, Inc.",67284,Ganado Solar,GBA,TX,ERCO,Batteries,MWH,BA,70.5,70.5,(OP) Operating,OP,2024,3
 59380,"Enel Green Power NA, Inc.",67284,Ganado Solar,GS1,TX,ERCO,Solar Photovoltaic,SUN,PV,150.5,150.5,(OP) Operating,OP,2023,10
 66151,"Sun Streams PVS, LLC",67285,Sun Streams 3,GEN01,AZ,AZPS,Solar Photovoltaic,SUN,PV,215.0,215.0,(OP) Operating,OP,2024,6
@@ -26239,6 +26265,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66174,"Carvers Creek, LLC",67342,Carvers Creek Solar,CARV,VA,PJM,Solar Photovoltaic,SUN,PV,54.9,54.9,(OP) Operating,OP,2024,8
 66174,"Carvers Creek, LLC",67342,Carvers Creek Solar,CARV2,VA,PJM,Solar Photovoltaic,SUN,PV,99.0,99.0,(OP) Operating,OP,2025,12
 66177,LSE Pisces LLC,67345,Smith Creek,SMI21,NY,NYIS,Solar Photovoltaic,SUN,PV,3.8,3.8,(OP) Operating,OP,2021,4
+15399,Avangrid Power LLC,67347,Osagrove Flats Wind,OF1,IL,PJM,Onshore Wind Turbine,WND,WT,150.0,150.0,(OP) Operating,OP,2026,11
 66180,"CPV Rogue's Wind, LLC",67348,"CPV Rogue's Wind, LLC",ROGUE,PA,PJM,Onshore Wind Turbine,WND,WT,114.0,109.9,(OP) Operating,OP,2026,6
 66182,"Green Mile Solar, LLC",67349,ME-EDFR-Phase I-Woolwich,WLWCH,ME,ISNE,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2023,9
 66183,"Tower Solar Partners, LLC",67350,ME-EDFR-Phase I-Embden,EMBDN,ME,ISNE,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2023,12
@@ -26520,10 +26547,12 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 58649,"SunStrong Management, LLC",67646,Walldog,WALLD,IL,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,11
 66305,"Rio Vista Executive Boat & RV Storage, LLC",67648,Rio Vista Solar,30200,CA,CISO,Solar Photovoltaic,SUN,PV,2.7,2.7,(OP) Operating,OP,2025,4
 61060,Cypress Creek Renewables,67654,Destiny Storage,DESTS,TX,ERCO,Batteries,MWH,BA,200.0,200.0,(OP) Operating,OP,2026,7
+61060,Cypress Creek Renewables,67666,Sundance (CO),SUNBA,CO,PSCO,Batteries,MWH,BA,50.0,50.0,(OP) Operating,OP,2026,11
 61060,Cypress Creek Renewables,67666,Sundance (CO),SUNDN,CO,PSCO,Solar Photovoltaic,SUN,PV,74.9,74.9,(OP) Operating,OP,2026,10
 66303,PFMD LL Jessup LLC,67670,MD JESSUP 7950 OCEANO AVE,22337,MD,PJM,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2024,9
 66304,PFMD LL Baltimore LLC,67671,MD BALTIMORE 4851 HOLABIRD AVE,21376,MD,PJM,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,67672,Cedar Trail,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2024,11
+6452,Florida Power & Light Co,67672,Cedar Trail,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,67673,Swallowtail,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2025,1
 66316,"Northumberland Solar, LLC",67675,Northumberland Solar,ENX33,PA,PJM,Solar Photovoltaic,SUN,PV,65.0,65.0,(OP) Operating,OP,2025,7
 66319,"Heartwood Solar, LLC",67677,Heartwood Solar,HWS,MI,MISO,Solar Photovoltaic,SUN,PV,150.0,150.0,(OP) Operating,OP,2026,4
@@ -26798,7 +26827,9 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66538,"Crooked Creek PV I, LLC",67993,Crooked Creek PV I,CRDCK,IL,MISO,Solar Photovoltaic,SUN,PV,99.0,99.0,(OP) Operating,OP,2026,4
 66541,"Solar DG CA Long Beach, LLC",67994,City of Long Beach Airport Lot A & B,COLBA,CA,LDWP,Solar Photovoltaic,SUN,PV,1.8,1.2,(OP) Operating,OP,2024,2
 66540,"Apex NC Solar, LLC",67997,Apex NC Solar,PGR28,NC,DUK,Solar Photovoltaic,SUN,PV,28.9,28.9,(OP) Operating,OP,2026,3
+66552,Blue Moon Energy LLC,68000,Blue Moon,BLUMN,KY,PJM,Solar Photovoltaic,SUN,PV,70.0,70.0,(OP) Operating,OP,2026,11
 68053,Modal Power LLC,68001,"Old Hayneville Solar, LLC",OLHAY,AL,SOCO,Solar Photovoltaic,SUN,PV,80.0,80.0,(OP) Operating,OP,2026,8
+68049,"Nofar USA Energy Investments and Management, LLC",68002,"Foley Solar, LLC",FOLEY,AL,SOCO,Solar Photovoltaic,SUN,PV,80.0,80.0,(OP) Operating,OP,2026,11
 66545,"Catalyze Breesport Road Microgrid, LLC",68003,NY Breesport 625 Breesport Rd,18205,NY,NYIS,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2025,6
 66546,"NY CDG Ontario 2, LLC",68004,Ontario 2 CDG,21108,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2025,6
 50123,"Leeward Asset Management, LLC",68006,Mayes County Solar,MYS,OK,SWPP,Solar Photovoltaic,SUN,PV,101.5,101.5,(OP) Operating,OP,2026,8
@@ -26810,6 +26841,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66549,Caballero CA Storage LLC,68012,Caballero,CAB11,CA,CISO,Batteries,MWH,BA,99.7,99.7,(OP) Operating,OP,2025,4
 66550,Telyon AMZ Windsor LLC,68013,Amazon BDL4,BDL4,CT,ISNE,Solar Photovoltaic,SUN,PV,3.9,3.9,(OP) Operating,OP,2025,1
 58649,"SunStrong Management, LLC",68016,Hollister Wastewater Facility,HOLWF,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2011,11
+60059,ZGlobal Inc,68018,Merced BESS,MRCDB,CA,CISO,Batteries,MWH,BA,3.0,3.0,(OP) Operating,OP,2026,11
 66264,AETS OpCo Holdings LLC,68020,Independence East,IE,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,7
 9187,City of Idaho Falls - (ID),68021,IFP Peaking Plant,IFPP1,ID,PACE,Natural Gas Internal Combustion Engine,NG,IC,2.5,2.5,(OP) Operating,OP,2026,1
 9187,City of Idaho Falls - (ID),68021,IFP Peaking Plant,IFPP2,ID,PACE,Natural Gas Internal Combustion Engine,NG,IC,2.5,2.5,(OP) Operating,OP,2026,1
@@ -26851,6 +26883,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66580,"Old Frontier Solar III PV, LLC",68069,Old Frontier Solar III,16502,MA,ISNE,Batteries,MWH,BA,2.0,2.0,(OP) Operating,OP,2022,9
 58468,Dominion Renewable Energy,68077,North Ridge Solar,NRIDG,VA,PJM,Solar Photovoltaic,SUN,PV,20.0,20.0,(OP) Operating,OP,2025,11
 50123,"Leeward Asset Management, LLC",68088,Twelvemile Solar 1,TS1,OK,SWPP,Solar Photovoltaic,SUN,PV,152.0,152.0,(OP) Operating,OP,2026,3
+50123,"Leeward Asset Management, LLC",68089,Twelvemile Solar 3,TS03,OK,SWPP,Solar Photovoltaic,SUN,PV,200.0,200.0,(OP) Operating,OP,2026,11
 66264,AETS OpCo Holdings LLC,68091,Independence Road (CSG),IR,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,11
 66264,AETS OpCo Holdings LLC,68092,Ruhlmann A (CSG),RA,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,11
 66583,"SR Arcadia South, LLC",68094,SR Arcadia,ARCAD,LA,MISO,Solar Photovoltaic,SUN,PV,4.5,4.5,(OP) Operating,OP,2026,6
@@ -26874,6 +26907,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 65869,Prologis Logistics Services Incorporated,68118,Addison 11-SLCHI404,CH404,IL,PJM,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2026,10
 65869,Prologis Logistics Services Incorporated,68130,Des Plaines 11-SLCHI211,CH211,IL,PJM,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2026,10
 65869,Prologis Logistics Services Incorporated,68131,Des Plaines 7-SLCHI819,CH819,IL,PJM,Solar Photovoltaic,SUN,PV,1.4,1.4,(OP) Operating,OP,2025,6
+65869,Prologis Logistics Services Incorporated,68132,Elk Grove 1-SLCHI701,CH701,IL,PJM,Solar Photovoltaic,SUN,PV,1.7,1.7,(OP) Operating,OP,2026,11
 65869,Prologis Logistics Services Incorporated,68136,Franklin Park 3-SLCHI803,CH803,IL,PJM,Solar Photovoltaic,SUN,PV,1.2,1.2,(OP) Operating,OP,2025,2
 65869,Prologis Logistics Services Incorporated,68142,Northlake 3-SLCHI303,CH303,IL,PJM,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2026,9
 65800,"Angelo Solar, LLC",68145,Angelo Solar,ANGSO,TX,ERCO,Solar Photovoltaic,SUN,PV,195.0,195.0,(OP) Operating,OP,2025,1
@@ -26909,6 +26943,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66634,Sequoia 1 Solar Project,68200,Sequoia 1,SEQ1,TX,ERCO,Solar Photovoltaic,SUN,PV,401.4,401.4,(OP) Operating,OP,2025,12
 66264,AETS OpCo Holdings LLC,68206,CAMILLUS B (CSG),CAM B,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,10
 66264,AETS OpCo Holdings LLC,68207,CAMILLUS A (CSG),CAM A,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,10
+66642,City of Little Rock - (AR),68208,City of Little Rock Solar Array,LRZBR,AR,MISO,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2026,11
 59300,PNM Resources,68210,Sandia Energy Center,BESS,NM,PNM,Batteries,MWH,BA,60.0,60.0,(OP) Operating,OP,2026,6
 65043,Madison Energy Investments LLC,68220,North Kern 2,NK2PV,CA,CISO,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2024,7
 65043,Madison Energy Investments LLC,68221,North Kern 1,NK1PV,CA,CISO,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2023,6
@@ -26927,6 +26962,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66675,DG Green Arrow LLC,68242,DG Green Arrow,GRARW,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,3
 68049,"Nofar USA Energy Investments and Management, LLC",68244,"Gransolar Texas One, LLC",GRTX1,TX,ERCO,Solar Photovoltaic,SUN,PV,50.0,50.0,(OP) Operating,OP,2025,2
 68049,"Nofar USA Energy Investments and Management, LLC",68246,BT Jungmann,JUNGM,TX,ERCO,Solar Photovoltaic,SUN,PV,40.0,40.0,(OP) Operating,OP,2025,2
+66661,SR Georgetown. LLC,68247,SR Georgetown,GRGTN,SC,DUK,Solar Photovoltaic,SUN,PV,50.0,50.0,(OP) Operating,OP,2026,11
 66662,"SR Gray, LLC",68248,SR Gray,GRAY,TN,TVA,Solar Photovoltaic,SUN,PV,6.0,6.0,(OP) Operating,OP,2026,4
 66667,"SR Sequatchie, LLC",68254,SR Sequatchie,SEQUA,TN,TVA,Solar Photovoltaic,SUN,PV,8.0,8.0,(OP) Operating,OP,2026,7
 66679,NY CDG Oneida 2 LLC,68259,Oneida 2 CDG,21108,NY,NYIS,Solar Photovoltaic,SUN,PV,3.3,3.3,(OP) Operating,OP,2025,12
@@ -26957,6 +26993,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66727,Blackwell Creek Solar LLC,68320,Blackwell Creek Solar,BC24,OR,PACW,Solar Photovoltaic,SUN,PV,1.4,1.4,(OP) Operating,OP,2024,12
 66717,Atlas VII LLC,68322,Atlas VII,ALT7A,AZ,CISO,Batteries,MWH,BA,180.0,180.0,(OP) Operating,OP,2025,10
 66717,Atlas VII LLC,68322,Atlas VII,ALT7B,AZ,CISO,Batteries,MWH,BA,120.0,120.0,(OP) Operating,OP,2025,10
+66718,Atlas VIII LLC,68323,Atlas VIII,ALT8A,AZ,CISO,Batteries,MWH,BA,210.0,210.0,(OP) Operating,OP,2026,11
 66719,Atlas IX LLC,68324,Atlas IX,ALT9,AZ,CISO,Batteries,MWH,BA,150.0,150.0,(OP) Operating,OP,2025,10
 66699,"SR Millington II, LLC",68326,SR Millington II,MILL2,TN,TVA,Solar Photovoltaic,SUN,PV,74.9,74.9,(OP) Operating,OP,2026,5
 56990,NJR Clean Energy Ventures Corporation,68327,CP East Hampton I & II Solar,EHAMP,CT,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2021,2
@@ -27067,6 +27104,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 66832,Pine Grove Solar LLC,68462,Pine Grove - (OR),PV1,OR,PACW,Solar Photovoltaic,SUN,PV,1.4,1.4,(OP) Operating,OP,2025,1
 66833,Orchard Knob Solar LLC,68463,Orchard Knob,PV1,OR,PACW,Solar Photovoltaic,SUN,PV,2.3,2.3,(OP) Operating,OP,2025,1
 66834,Round Lake Solar LLC,68464,Round Lake,PV1,OR,PACW,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2024,12
+66798,"Imperator Solar, LLC",68465,Imperator Solar,22324,CA,CISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,11
 66217,Copia Power,68466,Centennial Flats,CFB1,AZ,AZPS,Batteries,MWH,BA,89.0,89.0,(OP) Operating,OP,2026,6
 66217,Copia Power,68466,Centennial Flats,CFB2,AZ,AZPS,Batteries,MWH,BA,89.0,89.0,(OP) Operating,OP,2026,7
 66217,Copia Power,68466,Centennial Flats,CFB3,AZ,AZPS,Batteries,MWH,BA,89.0,89.0,(OP) Operating,OP,2026,9
@@ -27103,6 +27141,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 20856,Wisconsin Power & Light Co,68501,McFarland Schools Customer Hosted,PV1,WI,MISO,Solar Photovoltaic,SUN,PV,1.4,1.4,(OP) Operating,OP,2026,6
 66872,MN CSG 2019-79 LLC,68505,MN CSG 2019-79,BONNI,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,5
 66873,MN CSG 2019-22 LLC,68506,MN CSG 2019-22,BRAUN,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,4
+66874,"Excelsior Energy Center, LLC",68507,Excelsior Energy Center,EEC,NY,NYIS,Solar Photovoltaic,SUN,PV,280.0,280.0,(OP) Operating,OP,2026,11
 66887,Zena Solar LLC,68508,Zena Solar,ZENA,OR,PGE,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2024,12
 67192,"RWE Americas, LLC",68509,"Ventasso Energy Storage, LLC",VNT,CA,CISO,Batteries,MWH,BA,50.0,50.0,(OP) Operating,OP,2026,3
 7140,Georgia Power Co,68512,McGrau Ford Battery Storage Facility,1,GA,SOCO,Batteries,MWH,BA,265.0,265.0,(OP) Operating,OP,2026,8
@@ -27367,11 +27406,13 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67066,MD CDG 002 LLC,68780,MD CDG 002,MD002,MD,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2024,12
 67067,ME CDG 004 LLC,68781,ME CDG 004,ME004,ME,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2024,12
 67068,ME CDG 005 LLC,68782,ME CDG 005,ME005,ME,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2024,12
+67069,NY CDG 009 LLC,68783,NY CDG 009,NY009,NY,NYIS,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2026,11
 67070,NY CDG 010 LLC,68784,NY CDG 010,NY010,NY,NYIS,Solar Photovoltaic,SUN,PV,1.2,1.2,(OP) Operating,OP,2025,3
 67723,"Choctaw Fields Solar Project, LLC",68786,Choctaw Fields Solar Project,USMNC,OK,SWPP,Solar Photovoltaic,SUN,PV,85.0,85.0,(OP) Operating,OP,2026,8
 65869,Prologis Logistics Services Incorporated,68788,JFC Slauson - SLLAX071,LA071,CA,CISO,Solar Photovoltaic,SUN,PV,1.2,1.2,(OP) Operating,OP,2026,6
 65869,Prologis Logistics Services Incorporated,68790,Dominguez - SLLAX512,LA512,CA,CISO,Solar Photovoltaic,SUN,PV,1.3,1.3,(OP) Operating,OP,2026,9
 65869,Prologis Logistics Services Incorporated,68791,Chatsworth Industrial Center 1-SLLAX601,LA601,CA,CISO,Solar Photovoltaic,SUN,PV,1.1,1.1,(OP) Operating,OP,2025,10
+65869,Prologis Logistics Services Incorporated,68793,Bandini - SLLAX710,LA710,CA,CISO,Solar Photovoltaic,SUN,PV,1.3,1.3,(OP) Operating,OP,2026,11
 65869,Prologis Logistics Services Incorporated,68794,Tracy 18 - SLCVA418,BS418,CA,CISO,Batteries,MWH,BA,1.5,1.5,(OP) Operating,OP,2026,2
 65869,Prologis Logistics Services Incorporated,68794,Tracy 18 - SLCVA418,CV418,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2025,10
 65869,Prologis Logistics Services Incorporated,68795,IPC 16 - SLCVA516,CV516,CA,CISO,Solar Photovoltaic,SUN,PV,1.7,1.7,(OP) Operating,OP,2026,2
@@ -27392,9 +27433,13 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 64846,"Google, Inc.",68816,Google Bayhill Solar PV and Microgrid,GBHPV,CA,CISO,Solar Photovoltaic,SUN,PV,1.2,0.9,(OP) Operating,OP,2024,7
 6452,Florida Power & Light Co,68817,Mallard,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,1
 6452,Florida Power & Light Co,68818,Sand Pine,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,4
+6452,Florida Power & Light Co,68818,Sand Pine,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,68819,Sea Grape,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,4
+6452,Florida Power & Light Co,68819,Sea Grape,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,68820,Big Brook,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,1
+6452,Florida Power & Light Co,68820,Big Brook,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,68821,Clover FL,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,4
+6452,Florida Power & Light Co,68821,Clover FL,2,FL,FPL,Batteries,MWH,BA,74.5,74.5,(OP) Operating,OP,2025,7
 6452,Florida Power & Light Co,68822,Flatford,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,1
 6452,Florida Power & Light Co,68823,Goldenrod,1,FL,FPL,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,1
 67087,"Aligned Digesters Co., LLC",68837,Godinho Dairy Digester,GEN1,CA,CISO,Other Waste Biomass,OBG,IC,1.0,1.0,(OP) Operating,OP,2026,1
@@ -27566,6 +27611,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 65539,Pivot Energy,69051,Chaberton Solar Blackburn,CHBL,DE,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2025,12
 65539,Pivot Energy,69052,MDD109-NCBP BLDG 11-Manekin,MD11,MD,PJM,Solar Photovoltaic,SUN,PV,2.4,2.4,(OP) Operating,OP,2026,9
 65539,Pivot Energy,69053,ILL060-Sangamon-Atchison,IL60,IL,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,8
+67217,"ATLAS Solar II, LLC",69054,ATLAS II,ALT2,AZ,CISO,Solar Photovoltaic,SUN,PV,100.0,100.0,(OP) Operating,OP,2026,11
 67218,"ATLAS SOLAR IV, LLC",69055,ATLAS SOLAR IV,ALTS4,AZ,CISO,Solar Photovoltaic,SUN,PV,300.0,300.0,(OP) Operating,OP,2026,10
 58509,"Affordable Solar Silver City, LLC",69061,ASG-4 Community Solar,ASG-4,NM,PNM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2025,12
 58509,"Affordable Solar Silver City, LLC",69062,ASG-8,ASG-8,NM,PNM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2025,10
@@ -27666,6 +27712,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 5416,"Duke Energy Carolinas, LLC",69172,Red Bud Solar Plant,68055,NC,DUK,Solar Photovoltaic,SUN,PV,80.0,80.0,(OP) Operating,OP,2025,10
 991,Air Products & Chemicals Inc,69173,Air Products Texas City,TXCTY,TX,ERCO,All Other,WH,ST,65.2,65.2,(OP) Operating,OP,2025,3
 61194,Generate Capital,69179,Chester,11154,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,1
+61194,Generate Capital,69182,KA 340,11225,IL,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,11
 65010,"SolAmerica Energy, LLC",69183,SAE Ottawa IL,S1,IL,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,9
 18454,Tampa Electric Co,69187,Big Bend 1 Solar and Battery Storage,1,FL,TEC,Solar Photovoltaic,SUN,PV,19.8,19.8,(OP) Operating,OP,2017,2
 18454,Tampa Electric Co,69187,Big Bend 1 Solar and Battery Storage,BESS1,FL,TEC,Batteries,MWH,BA,12.6,10.0,(OP) Operating,OP,2019,12
@@ -27682,6 +27729,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61194,Generate Capital,69201,KA361,11220,IL,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,1
 61194,Generate Capital,69202,KE109,11203,IL,PJM,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2026,7
 61194,Generate Capital,69203,KN07,11227,IL,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,7
+61194,Generate Capital,69207,Osman Trust,11215,IL,PJM,Solar Photovoltaic,SUN,PV,4.5,4.5,(OP) Operating,OP,2026,11
 61194,Generate Capital,69208,Route 14-1,11036,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,7
 61194,Generate Capital,69209,Route 14-2,11037,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,7
 67312,Lineage Logistics Solar PV - Salem OR,69210,Salem Henningsen,383,OR,PGE,Solar Photovoltaic,SUN,PV,1.1,1.1,(OP) Operating,OP,2024,5
@@ -27740,6 +27788,9 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67356,"RPC Merchant, LLC",69269,Pyote Gas,PYOT3,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,2.5,2.5,(OP) Operating,OP,2026,7
 67356,"RPC Merchant, LLC",69269,Pyote Gas,PYOT4,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,2.5,2.5,(OP) Operating,OP,2026,7
 67316,Juniper Sol Solar,69270,Juniper Sol Solar CSG,JUNIP,NM,PNM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,6
+67356,"RPC Merchant, LLC",69271,Staghorn Gas,STAG1,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,3.3,3.3,(OP) Operating,OP,2026,11
+67356,"RPC Merchant, LLC",69271,Staghorn Gas,STAG2,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,3.3,3.3,(OP) Operating,OP,2026,11
+67356,"RPC Merchant, LLC",69271,Staghorn Gas,STAG3,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,3.3,3.3,(OP) Operating,OP,2026,11
 67317,Danton XI Solar LLC,69273,Danton XI Solar LLC,100DA,MA,ISNE,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2014,1
 67372,"Dunkirk Solar Two, LLC",69274,Dunkirk Solar Two,21687,NY,NYIS,Solar Photovoltaic,SUN,PV,4.8,4.8,(OP) Operating,OP,2026,7
 64897,"Generate ER-NG, LLC",69279,NEWPP,NEWP1,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,30.0,30.0,(SB) Standby/Backup: available for service but not normally used,SB,2024,1
@@ -27765,6 +27816,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67386,Regis Palacios LLC,69302,Regis Palacios,PALAC,TX,ERCO,Batteries,MWH,BA,9.9,9.9,(OP) Operating,OP,2024,11
 60531,Standard Solar,69303,Enterprise MN - Buscho CSG,BUSCH,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,12
 60531,Standard Solar,69304,Enterprise MN - Ferche CSG,FERCH,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,12
+60531,Standard Solar,69305,Enterprise MN - Fitzthum,FITZH,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2026,11
 67396,Costen Solar LLC,69306,Costen Solar,COSTN,MD,PJM,Solar Photovoltaic,SUN,PV,8.8,8.8,(OP) Operating,OP,2024,8
 60531,Standard Solar,69307,Enterprise MN - Hu's on First CSG,HUSON,MN,MISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,12
 67345,"Esmen Solar 1, LLC",69308,NL IL - Esmen East CSG,ESMNE,IL,MISO,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,5
@@ -27945,6 +27997,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67504,"Marubeni Power International, Inc.",69511,Palmview BESS,PALMV,TX,ERCO,Batteries,MWH,BA,9.9,9.9,(OP) Operating,OP,2026,7
 67504,"Marubeni Power International, Inc.",69512,SE Edinburg BESS,SEEDI,TX,ERCO,Batteries,MWH,BA,9.9,9.9,(OP) Operating,OP,2026,7
 56990,NJR Clean Energy Ventures Corporation,69515,Mansfield Landfill,MNSFL,CT,ISNE,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2026,6
+56990,NJR Clean Energy Ventures Corporation,69516,Hamms Landfill,HAMM,NJ,PJM,Solar Photovoltaic,SUN,PV,6.0,6.0,(OP) Operating,OP,2026,11
 67501,Pilot Rock Solar 1 LLC,69518,Pilot Rock Solar 1,Q0666,OR,PACW,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,8
 67502,Pilot Rock Solar 2 LLC,69519,Pilot Rock Solar 2,Q1045,OR,PACW,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2025,8
 67503,Archtop Property Management LLC,69521,Archtop Solar,ARCH1,IL,MISO,Solar Photovoltaic,SUN,PV,61.4,61.4,(OP) Operating,OP,2026,6
@@ -27973,6 +28026,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 65043,Madison Energy Investments LLC,69546,Broadhead,SP136,ME,ISNE,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2023,3
 62112,Atlantic Health System,69547,Morristown Medical Center,CHPS1,NJ,PJM,Natural Gas Fired Combustion Turbine,NG,GT,4.6,3.4,(OP) Operating,OP,2022,2
 62759,Geronimo Power,69550,"Dodson Creek Solar, LLC",DODSN,OH,PJM,Solar Photovoltaic,SUN,PV,117.0,117.0,(OP) Operating,OP,2025,6
+67523,Danville VA BESS 2 LLC,69552,Danville VA BESS 2,90916,VA,PJM,Batteries,MWH,BA,11.0,11.0,(OP) Operating,OP,2026,10
+60531,Standard Solar,69554,BPL NJ - Belmont,BELMO,NJ,PJM,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2026,11
 60531,Standard Solar,69555,Citrine NJ - West Pkwy,WESTP,NJ,PJM,Solar Photovoltaic,SUN,PV,2.3,2.3,(OP) Operating,OP,2026,6
 60531,Standard Solar,69556,Pluma - Clovis Concrete North CSG,CLOCN,NM,SWPP,Solar Photovoltaic,SUN,PV,3.4,3.4,(OP) Operating,OP,2026,4
 60531,Standard Solar,69557,Pluma - Reynolds (CSG),REYNO,NM,PNM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,1
@@ -28003,6 +28058,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67533,Marvin Composites,69583,Marvin Composites,NGSE,ND,MISO,Natural Gas Internal Combustion Engine,NG,IC,0.5,0.5,(SB) Standby/Backup: available for service but not normally used,SB,2024,8
 67535,"Kaufman Solar, LLC",69585,Kaufman Solar,5568,TX,ERCO,Solar Photovoltaic,SUN,PV,200.0,200.0,(OP) Operating,OP,2026,9
 67528,"Pekin Community High School, LLC",69587,Pekin Community High School,SOLAR,IL,PJM,Solar Photovoltaic,SUN,PV,1.4,0.5,(OP) Operating,OP,2025,6
+60531,Standard Solar,69592,NL NY- Pulaski,PSKBS,NY,NYIS,Batteries,MWH,BA,2.5,2.5,(OP) Operating,OP,2026,10
+60531,Standard Solar,69592,NL NY- Pulaski,PSKPV,NY,NYIS,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2026,10
 59122,The Medical Center Company,69593,MCCo BESS Generating Facility,1,OH,PJM,Batteries,MWH,BA,3.9,3.9,(OP) Operating,OP,2026,10
 59122,The Medical Center Company,69593,MCCo BESS Generating Facility,2,OH,PJM,Batteries,MWH,BA,3.9,3.9,(OP) Operating,OP,2026,10
 59122,The Medical Center Company,69593,MCCo BESS Generating Facility,3,OH,PJM,Batteries,MWH,BA,3.9,3.9,(OP) Operating,OP,2026,10
@@ -28032,6 +28089,8 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67549,38DN Asset Management LLC,69623,Rose Hill Road Solar 2 - Spafford 2,SPAF2,NY,NYIS,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,5
 67549,38DN Asset Management LLC,69624,Rose Hill Road Solar 1 - Spafford 1,SPAF1,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2025,5
 67549,38DN Asset Management LLC,69625,Moore Rd,MRPV,NY,NYIS,Solar Photovoltaic,SUN,PV,4.8,4.8,(OP) Operating,OP,2026,2
+67557,FRP Miller Solar LLC,69626,FRP Miller Solar,BMF,FL,JEA,Batteries,MWH,BA,50.0,50.0,(OP) Operating,OP,2026,11
+67557,FRP Miller Solar LLC,69626,FRP Miller Solar,SMF,FL,JEA,Solar Photovoltaic,SUN,PV,74.5,74.5,(OP) Operating,OP,2026,11
 6455,"Duke Energy Florida, LLC",69627,Jumper Creek Solar Plant,JCSP1,FL,FPC,Solar Photovoltaic,SUN,PV,74.9,74.9,(OP) Operating,OP,2026,4
 67560,"Big Muddy Solar Project, LLC",69629,Big Muddy Solar,BIGM1,IL,MISO,Solar Photovoltaic,SUN,PV,95.0,95.0,(OP) Operating,OP,2026,10
 65173,United States Solar Corporation,69630,USS Man Solar LLC,USMAN,IL,PJM,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,12
@@ -28118,7 +28177,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61194,Generate Capital,69744,"Altamont Road Solar, LLC",11085,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,5
 59135,Inst and Envir Div Marine Logistics Base,69745,MCLB Biosteam to Energy,8100,GA,SOCO,All Other,PUR,ST,8.5,8.3,(OP) Operating,OP,2001,1
 61194,Generate Capital,69746,"Brodhead Solar, LLC",10899,NY,NYIS,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2024,1
-67640,Faraday Solar B LLC,69748,Faraday Solar,FARPV,UT,PACE,Solar Photovoltaic,SUN,PV,525.0,525.0,(OP) Operating,OP,2025,9
+59380,"Enel Green Power NA, Inc.",69748,Faraday Solar,FARPV,UT,PACE,Solar Photovoltaic,SUN,PV,525.0,525.0,(OP) Operating,OP,2025,9
 64449,"Texas Microgrid, LLC",69751,HEB_CPS00793,H7931,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2025,1
 64449,"Texas Microgrid, LLC",69751,HEB_CPS00793,H7932,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2025,1
 64449,"Texas Microgrid, LLC",69751,HEB_CPS00793,H7933,TX,ERCO,Natural Gas Internal Combustion Engine,NG,IC,0.4,0.4,(OP) Operating,OP,2025,1
@@ -28159,6 +28218,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67752,"Lebanon West Lebanon Solar 1, LLC",69801,Lebanon West Lebanon Solar 1,LW754,ME,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2024,12
 67753,"Berwick Hubbard Solar 1, LLC",69802,Berwick Hubbard Solar 1,BH448,ME,ISNE,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2024,12
 67733,"55 Drive BESS, LLC",69803,55 Drive BESS,55DRI,NY,NYIS,Batteries,MWH,BA,4.6,4.6,(OP) Operating,OP,2025,3
+67735,Matrix Renewables,69806,"Gaskell West Storage 1, LLC",GWBS1,CA,CISO,Batteries,MWH,BA,21.6,21.6,(OP) Operating,OP,2026,11
 67754,"Coast Energy Holdings, LLC",69822,Holtsville Coast Solar Project,HOLTS,NY,NYIS,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,12
 67755,Blackwater Rd Solar LLC,69824,Blackwater Rd Solar,26056,NH,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,12
 65677,Dimension Energy LLC,69826,Ohara CSG 1 LLC,OHAR1,PA,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2026,4
@@ -28227,7 +28287,11 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67789,Trane US Inc,69926,Trane Pueblo,TRPPV,CO,PSCO,Solar Photovoltaic,SUN,PV,1.4,1.4,(OP) Operating,OP,2023,6
 13739,Northeast Power,69928,Osmond 1,OSDF1,NE,SWPP,Petroleum Liquids,DFO,IC,1.6,1.6,(OP) Operating,OP,2023,12
 66783,"OneEnergy, Inc.",69933,Clark Solar-Longwood,CLARK,WI,MISO,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2026,9
+66783,"OneEnergy, Inc.",69934,Falun,FALUN,WI,MISO,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2026,11
+66783,"OneEnergy, Inc.",69935,Gilman,GILMN,WI,MISO,Solar Photovoltaic,SUN,PV,3.8,3.8,(OP) Operating,OP,2026,11
+66783,"OneEnergy, Inc.",69936,Kalmar,KALMR,MN,MISO,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2026,11
 66783,"OneEnergy, Inc.",69938,Ringe,RINGE,MN,MISO,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2026,9
+66783,"OneEnergy, Inc.",69940,Teeple Creek,TEEPL,IA,MISO,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2026,11
 62836,Navisun LLC,69942,Dudley,DUBA,MA,ISNE,Batteries,MWH,BA,2.4,2.4,(OP) Operating,OP,2024,4
 62836,Navisun LLC,69942,Dudley,DUDL,MA,ISNE,Solar Photovoltaic,SUN,PV,3.6,3.6,(OP) Operating,OP,2024,4
 62836,Navisun LLC,69943,Sheffield Hewins,HEWIN,MA,ISNE,Solar Photovoltaic,SUN,PV,2.1,2.1,(OP) Operating,OP,2022,12
@@ -28236,6 +28300,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67785,DS Containers LLC,69953,DS Containers,DSC,IL,PJM,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2025,7
 67800,Kearsarge Southampton LLC,69954,Kearsarge Southampton,SOUTH,NY,ISNE,Solar Photovoltaic,SUN,PV,4.5,4.5,(OP) Operating,OP,2025,2
 67801,Kearsarge St Johnsville LLC,69955,Kearsarge St Johnsville,SJOHN,NY,ISNE,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2025,10
+64366,Terra-Gen Operating Co-Hybrid,69956,Sanborn Hybrid 3,S10PV,CA,CISO,Solar Photovoltaic,SUN,PV,210.0,210.0,(OP) Operating,OP,2026,11
 64366,Terra-Gen Operating Co-Hybrid,69956,Sanborn Hybrid 3,S8,CA,CISO,Solar Photovoltaic,SUN,PV,55.0,55.0,(OP) Operating,OP,2026,10
 60520,SoCore Energy LLC,69957,Illinois PV Adams 1A,PV,IL,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,12
 60520,SoCore Energy LLC,69958,Illinois PV Adams 1B,PV,IL,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,12
@@ -28254,6 +28319,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67824,"Pomfret II PV, LLC",69986,Pomfret II Community Solar,PV1,NY,NYIS,Solar Photovoltaic,SUN,PV,4.7,4.7,(OP) Operating,OP,2026,3
 67825,"2065 George St Solar, LLC",69987,2065 George St Community Solar,PV1,IL,PJM,Solar Photovoltaic,SUN,PV,3.2,3.2,(OP) Operating,OP,2026,4
 3046,Duke Energy Progress - (NC),69988,Warsaw 2 Energy Storage,WBA2,NC,CPLE,Batteries,MWH,BA,11.0,10.1,(OP) Operating,OP,2026,9
+65677,Dimension Energy LLC,70006,Perry Route 104 Solar LLC,PERRR,PA,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2026,11
 7570,Great River Energy,70013,Arrowhead Emergency Generating Station,1,MN,MISO,Petroleum Liquids,DFO,IC,2.0,1.6,(OP) Operating,OP,2009,5
 7570,Great River Energy,70013,Arrowhead Emergency Generating Station,2,MN,MISO,Petroleum Liquids,DFO,IC,2.0,1.6,(OP) Operating,OP,2009,5
 7570,Great River Energy,70013,Arrowhead Emergency Generating Station,3,MN,MISO,Petroleum Liquids,DFO,IC,2.0,1.6,(OP) Operating,OP,2009,5
@@ -28267,6 +28333,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67830,"IL Solar Bradley Project2, LLC",70015,IL - ForeFront CS (BBCHS 2) Community Solar,BCHS2,IL,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,3
 67831,"IL Solar Brimfield Project2, LLC",70016,IL - ForeFront CS (Brimfield 2),BRMF2,IL,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,11
 67832,"IL Solar Huntley Project1, LLC",70017,IL - ForeFront CS (Huntley),HNTLY,IL,PJM,Solar Photovoltaic,SUN,PV,2.9,2.9,(OP) Operating,OP,2025,11
+65677,Dimension Energy LLC,70031,"Zebrawood Solar, LLC",ZEBRA,IL,MISO,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2026,11
 65043,Madison Energy Investments LLC,70036,St. Josephs Wayne,SP418,NJ,PJM,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2026,7
 10810,LAX Airport,70037,LAX Rental Car Center Solar Power Plant,TOTAL,CA,LDWP,Solar Photovoltaic,SUN,PV,4.8,4.8,(OP) Operating,OP,2025,12
 63689,"Wonderful Renewable Energy, LLC.",70038,Wingmaster,WINGM,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2025,12
@@ -28372,6 +28439,9 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67300,"Onsite Partners Projectco, LLC",70217,Kroger,KPENG,OH,PJM,Natural Gas Internal Combustion Engine,NG,IC,1.5,1.5,(OP) Operating,OP,2022,1
 67300,"Onsite Partners Projectco, LLC",70224,GVEC,GVECS,TX,ERCO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2017,12
 11018,Lincoln Electric System,70226,2nd & N BESS,1,NE,SWPP,Batteries,MWH,BA,3.0,3.0,(OP) Operating,OP,2026,7
+60531,Standard Solar,70227,AC IL - Lockport East,LOCKE,IL,PJM,Solar Photovoltaic,SUN,PV,3.1,3.1,(OP) Operating,OP,2026,10
+60531,Standard Solar,70228,AC IL - Lockport West,LOCKW,IL,PJM,Solar Photovoltaic,SUN,PV,3.4,3.4,(OP) Operating,OP,2026,10
+67449,"East Point Energy, LLC",70232,"Evergreen Energy Center, LLC",EVERG,VA,PJM,Batteries,MWH,BA,20.0,20.0,(OP) Operating,OP,2026,11
 67938,"South River OnSite Generation, LLC",70239,South River BESS Phase 1,SOUR1,NJ,PJM,Batteries,MWH,BA,9.9,9.9,(OP) Operating,OP,2025,1
 67935,Brainerd Solar LLC,70241,Brainerd Waste Water Plant,BWWPL,MN,MISO,Solar Photovoltaic,SUN,PV,1.4,1.4,(OP) Operating,OP,2024,5
 67936,"Ogdensburg Solar Partners, LLC",70243,Ogdensburg Solar Array,OGDEN,NY,NYIS,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2018,12
@@ -28428,7 +28498,9 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 471,Amana Society Service Co,70332,ASSC Digester Power Plant,FDIC2,IA,MISO,Other Waste Biomass,OBG,IC,0.7,0.7,(OP) Operating,OP,2009,10
 471,Amana Society Service Co,70332,ASSC Digester Power Plant,FDIC3,IA,MISO,Other Waste Biomass,OBG,IC,0.7,0.7,(OP) Operating,OP,2009,10
 471,Amana Society Service Co,70332,ASSC Digester Power Plant,FDIC4,IA,MISO,Other Waste Biomass,OBG,IC,0.7,0.7,(OS) Out of service and NOT expected to return to service in next calendar year,OS,2009,10
+65539,Pivot Energy,70337,Pivot Solar 71 LLC,PS71,CO,PSCO,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2026,11
 67992,MD - Ameresco - Swanton Mt. Zion ANEM - A1,70342,Swanton MD Mt Zion Rd ANEM Solar LLC (CSG),ZION1,MD,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,6
+67978,"Rush Springs Solar, LLC",70344,Rush Springs Solar,RSPV,OK,SWPP,Solar Photovoltaic,SUN,PV,200.0,200.0,(OP) Operating,OP,2026,10
 67981,"IL Solar Lena Project1, LLC",70346,IL-Forefront ComEd-Lena 1,LENA1,IL,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,12
 67982,"IL Solar Lena Project2, LLC",70347,IL-Forefront ComEd-Lena 2,LENA2,IL,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,12
 67983,"IL Solar Chillicothe Project1, LLC",70348,IL-Forefront-Ameren- Chillicothe 1,CHILL,IL,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,8
@@ -28444,6 +28516,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 63689,"Wonderful Renewable Energy, LLC.",70368,Ranch 4220,R4220,CA,CISO,Solar Photovoltaic,SUN,PV,1.1,1.1,(OP) Operating,OP,2026,9
 63689,"Wonderful Renewable Energy, LLC.",70369,Ranch 4260,R4260,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2026,8
 63689,"Wonderful Renewable Energy, LLC.",70371,Lerdo East,LEREA,CA,CISO,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2026,8
+63689,"Wonderful Renewable Energy, LLC.",70372,Lerdo Middle,LERMI,CA,CISO,Solar Photovoltaic,SUN,PV,2.4,2.4,(OP) Operating,OP,2026,10
 65849,ClearGen LLC,70383,1875 West Street Solar,SOLAR,CA,CISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2020,1
 61980,Valta Energy,70384,"Yorktown NY 1, LLC",1439,NY,NYIS,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2025,12
 61980,Valta Energy,70384,"Yorktown NY 1, LLC",YN01,NY,NYIS,Batteries,MWH,BA,1.5,1.5,(OP) Operating,OP,2025,12
@@ -28480,6 +28553,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 67082,"Headwater Energy, LLC",70433,"Ebbie Solar, LLC",28,SC,CPLE,Solar Photovoltaic,SUN,PV,10.0,10.0,(OP) Operating,OP,2025,12
 67082,"Headwater Energy, LLC",70434,"OWC Energy Holdings, LLC",29,CA,CISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2021,12
 68005,Peppertown Road Solar LLC,70438,VA - Ameresco - Mechanicsville,MECH1,VA,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2025,6
+60531,Standard Solar,70440,NL IL Braceville,BRACE,IL,PJM,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,10
 61194,Generate Capital,70444,Cottonwood - IL,11131,IL,MISO,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2026,8
 68043,"555 W 167th St Solar, LLC",70445,W 167th St,PV1,IL,PJM,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2026,10
 68040,Dragon's Breath Solar LLC PV,70446,Dragon's Breath Solar LLC PV,33699,IL,MISO,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,9
@@ -28496,7 +28570,10 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 65043,Madison Energy Investments LLC,70482,Spring Run,SP403,VA,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2025,9
 65043,Madison Energy Investments LLC,70483,Mountain Point- Sharptown Community Solar,SP241,MD,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,9
 65043,Madison Energy Investments LLC,70484,St. Josephs Paterson,SP417,NJ,PJM,Solar Photovoltaic,SUN,PV,2.5,2.5,(OP) Operating,OP,2025,12
+68057,"Hacadam Hill Solar, LLC",70491,Hacadam Hill Solar,11558,NY,NYIS,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2026,11
 68074,Welcome Solar III LLC,70496,Welcome Solar III,WEL03,PA,PJM,Solar Photovoltaic,SUN,PV,21.0,21.0,(OP) Operating,OP,2026,9
+68072,EESolar33 LLC,70504,EESolar33,PV1,MN,MISO,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2026,11
+65869,Prologis Logistics Services Incorporated,70507,Prologis - SLNNJ036 - Community Solar,NN036,NJ,PJM,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2026,11
 68078,"ZNC Turkey Creek, LLC",70511,"ZNC Turkey Creek, LLC",MT-1,NC,DUK,Other Waste Biomass,OBG,GT,1.0,0.9,(OP) Operating,OP,2025,12
 68078,"ZNC Turkey Creek, LLC",70511,"ZNC Turkey Creek, LLC",MT-2,NC,DUK,Other Waste Biomass,OBG,GT,1.0,0.9,(OP) Operating,OP,2025,12
 68078,"ZNC Turkey Creek, LLC",70511,"ZNC Turkey Creek, LLC",MT-3,NC,DUK,Other Waste Biomass,OBG,GT,1.0,0.9,(OP) Operating,OP,2025,12
@@ -28524,6 +28601,12 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61227,Nautilus Solar Solutions,70532,Jacob's Place,3155,MD,PJM,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2026,6
 61227,Nautilus Solar Solutions,70539,LI77,16057,IL,PJM,Solar Photovoltaic,SUN,PV,4.5,4.5,(OP) Operating,OP,2026,7
 61227,Nautilus Solar Solutions,70540,Maverick One,2998,MD,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,7
+60531,Standard Solar,70548,Cenergy IL - Worden,WRDEN,IL,MISO,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,10
+68092,Meadow Creek VA BESS 1 LLC,70550,Meadow Creek VA BESS 1,9014,VA,PJM,Batteries,MWH,BA,4.0,4.0,(OP) Operating,OP,2026,11
+68093,Piney River VA BESS 1 LLC,70551,Piney River VA BESS 1,90915,VA,PJM,Batteries,MWH,BA,4.0,4.0,(OP) Operating,OP,2026,11
+68090,Colleen VA BESS 1 LLC,70552,Colleen VA BESS 1,90913,VA,PJM,Batteries,MWH,BA,4.0,4.0,(OP) Operating,OP,2026,11
+68091,Salem VA BESS 1 LLC,70553,Salem VA BESS 1,90912,VA,PJM,Batteries,MWH,BA,4.0,4.0,(OP) Operating,OP,2026,11
+60531,Standard Solar,70555,Cenergy IL - Zion Park District,ZIONP,IL,PJM,Solar Photovoltaic,SUN,PV,2.3,2.3,(OP) Operating,OP,2026,11
 57128,Bloom Energy,70556,"AbbieVie, Inc. - Worcester, MA",G001,MA,ISNE,Other Natural Gas,NG,FC,3.0,3.0,(OP) Operating,OP,2026,2
 57128,Bloom Energy,70557,"AmericoldCA - Plainville, CT",G003,CT,CISO,Other Natural Gas,NG,FC,2.0,2.0,(OP) Operating,OP,2023,3
 57128,Bloom Energy,70558,"BD Biosciences - Milpitas, CA",G003,CA,CISO,Other Natural Gas,NG,FC,1.2,1.2,(OP) Operating,OP,2023,12
@@ -28535,6 +28618,7 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61227,Nautilus Solar Solutions,70571,SU94,12695,DE,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,12
 61227,Nautilus Solar Solutions,70572,Barnes East,5947,NY,NYIS,Solar Photovoltaic,SUN,PV,4.4,4.4,(OP) Operating,OP,2025,12
 61227,Nautilus Solar Solutions,70573,SU165,12694,DE,PJM,Solar Photovoltaic,SUN,PV,2.1,2.1,(OP) Operating,OP,2025,12
+61227,Nautilus Solar Solutions,70574,Sandoval 2,14237,IL,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,9
 61227,Nautilus Solar Solutions,70575,Champlain III,14411,NY,NYIS,Solar Photovoltaic,SUN,PV,3.1,3.1,(OP) Operating,OP,2025,8
 61227,Nautilus Solar Solutions,70576,Goose Haven,3154,MD,PJM,Solar Photovoltaic,SUN,PV,1.7,1.7,(OP) Operating,OP,2025,8
 61227,Nautilus Solar Solutions,70577,Hanover 2,3154,MD,PJM,Solar Photovoltaic,SUN,PV,1.7,1.7,(OP) Operating,OP,2025,8
@@ -28551,3 +28635,66 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 61227,Nautilus Solar Solutions,70609,Barnes West,5948,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,2
 61227,Nautilus Solar Solutions,70610,St. Jacob,14240,IL,MISO,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2026,1
 65043,Madison Energy Investments LLC,70910,Willard ZPB 414,SP642,MA,ISNE,Batteries,MWH,BA,4.9,4.9,(OP) Operating,OP,2025,12
+61227,Nautilus Solar Solutions,70911,St. John - (IL) CSG,14241,IL,MISO,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2026,6
+70925,"EDPRNA DG NY Sentinel Heights Solar, LLC",70919,NY - Sentinel Heights,NYSH,NY,NYIS,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2023,8
+70926,"EDPRNA DG Bristol I, LLC",70920,ME - Bristol Community Solar I,BEBCS,ME,ISNE,Solar Photovoltaic,SUN,PV,3.5,3.5,(OP) Operating,OP,2024,12
+70927,"Generate USF N Las Vegas, LLC",70921,NV - US Foods - North Las Vegas,USFNV,NV,NEVP,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2025,3
+70928,"HB Steel Community Solar, LLC",70922,NY - Hemlock Hills,NYHH,NY,NYIS,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2023,12
+70929,"Morgan Road Solar East, LLC",70923,NY - VDEReturns - 8150 Morgan East,NYVME,NY,NYIS,Solar Photovoltaic,SUN,PV,4.5,4.5,(OP) Operating,OP,2024,8
+70930,"Morgan Road Solar West, LLC",70924,NY - VDEReturns - 8150 Morgan West,NYVMW,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2024,8
+70942,ASP2 Rural LLC,70926,Dirt Solar,DIRT,ME,ISNE,Solar Photovoltaic,SUN,PV,2.6,2.5,(OP) Operating,OP,2020,12
+70931,"Generate USF Fairburn, LLC",70927,GA - US Foods - Fairburn,USFGF,GA,SOCO,Solar Photovoltaic,SUN,PV,1.8,1.8,(OP) Operating,OP,2025,9
+70932,"RPIL Solar 11, LLC",70928,IL - Bobcat - Shaler,BCSHL,IL,MISO,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,3
+70933,"EDPRNA DG Morton Solar, LLC",70929,IL - VP - Morton,ILVPM,IL,MISO,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,3
+70934,"Bar Harbor Community Solar, LLC",70930,ME - Bar Harbor,MEBH,ME,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,5
+70935,"EDPRNA DG Dickinson Solar, LLC",70931,NY - Citizens - Dickinson,NYCD,NY,NYIS,Solar Photovoltaic,SUN,PV,3.8,3.8,(OP) Operating,OP,2025,6
+70936,"EDPRNA DG Westmoreland Solar, LLC",70932,NY - Citizens - Westmoreland,NYCW,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2025,11
+70937,"Bear Peak Glen Hope, LLC",70933,PA - Bear Peak - Glen Hope,PAGH,PA,PJM,Solar Photovoltaic,SUN,PV,3.0,3.0,(OP) Operating,OP,2026,3
+70938,Emporium Equity Group LLC,70934,PA - McClure,BCSHL,PA,PJM,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2026,3
+70939,"RPIL Solar 6, LLC",70935,IL - Bobcat - Robinson Road,BCRR,IL,MISO,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,3
+70940,"RPIL Solar 16, LLC",70936,IL - Bobcat - SMC,BCSMC,IL,MISO,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2025,12
+70908,"EDPRNA DG NY Brookhaven, LLC",70937,NY - Brookhaven Carport,NYBHC,NY,NYIS,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2023,7
+70909,"RI Abrava Solar, LLC",70942,RI- Abrava Way,RIABW,RI,ISNE,Solar Photovoltaic,SUN,PV,2.9,2.9,(OP) Operating,OP,2022,12
+70910,"German Community Solar, LLC",70943,NY- German Community Solar,NYGCS,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2022,12
+70911,"Potsdam Community Solar, LLC",70944,NY - Potsdamn I,NYPD,NY,NYIS,Solar Photovoltaic,SUN,PV,3.9,3.9,(OP) Operating,OP,2022,8
+70912,"Penn Yan Solar I, LLC",70945,NY - Penn Yan Solar I,NYPYS,NY,NYIS,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2022,6
+70913,"East River Solar, LLC",70946,NY - CSG - East River Solar,NYERS,NY,NYIS,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2021,6
+70914,"Lime Hollow Solar, LLC",70947,NY - CSG - Lime Hollow,NYLH,NY,NYIS,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2021,4
+70915,"Cortland-Virgil Road Solar, LLC",70948,NY- CSG- Cortland- Virgil Road,NYCVR,NY,NYIS,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2021,4
+70916,"Route 13 Solar, LLC",70949,NY - CSG - Route 13,NYR13,NY,NYIS,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2021,4
+70917,"McLean Solar 2, LLC",70950,NY- CSG- McLean Solar 2,NYMCL,NY,NYIS,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2021,2
+70918,"EDPRNA DG MA Adams II, LLC",70951,MA- C2 MA Adams II - 111 Adams,MAAII,MA,ISNE,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2018,3
+70919,"EDPRNA DG MA Adams I, LLC",70952,MA- C2 MA Adams I - 100 Adams,MAADS,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2017,9
+70920,"EDPRNA DG MA Swansea, LLC",70953,MA- C2 MA Swansea- 788 Wood,MASWN,MA,ISNE,Solar Photovoltaic,SUN,PV,1.7,1.7,(OP) Operating,OP,2017,8
+61194,Generate Capital,70958,Bagby Solar,11214,IL,PJM,Solar Photovoltaic,SUN,PV,3.3,3.3,(OP) Operating,OP,2026,11
+61194,Generate Capital,70960,KA335,11223,IL,PJM,Solar Photovoltaic,SUN,PV,4.0,4.0,(OP) Operating,OP,2026,11
+61149,Fort Hays State University,70966,Akers Energy Center,GEN 1,KS,SWPP,Petroleum Liquids,DFO,IC,1.2,1.2,(OA) Out of service but expected to return to service in next calendar year,OA,2022,4
+61149,Fort Hays State University,70966,Akers Energy Center,GEN 2,KS,SWPP,Petroleum Liquids,DFO,IC,1.2,1.2,(OA) Out of service but expected to return to service in next calendar year,OA,2022,4
+61149,Fort Hays State University,70966,Akers Energy Center,GEN 3,KS,SWPP,Petroleum Liquids,DFO,IC,1.4,1.4,(OP) Operating,OP,2010,1
+60281,"Altus Power America Management, LLC",70968,"Pueblo CSG Project, LLC",CSGP1,CO,WACM,Solar Photovoltaic,SUN,PV,1.6,1.6,(OP) Operating,OP,2020,12
+60281,"Altus Power America Management, LLC",70969,"East 12th 009412 SCS Saunders, LLC",WAHOO,NE,SWPP,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2024,3
+60281,"Altus Power America Management, LLC",70970,"SCS 36th 012124 Aurora, LLC",DEN5,CO,PSCO,Solar Photovoltaic,SUN,PV,1.9,1.9,(OP) Operating,OP,2025,3
+60281,"Altus Power America Management, LLC",70971,Amazon - PIT2,PIT2A,PA,PJM,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2024,9
+60281,"Altus Power America Management, LLC",70971,Amazon - PIT2,PIT2B,PA,PJM,Solar Photovoltaic,SUN,PV,1.5,1.5,(OP) Operating,OP,2024,9
+60281,"Altus Power America Management, LLC",70972,Kern Bakersfield HS,KSBDF,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2017,3
+60281,"Altus Power America Management, LLC",70973,Kern HSD Foothill HS,KSDFH,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2016,12
+60281,"Altus Power America Management, LLC",70974,Kern HSD Highland HS Main,KSDH1,CA,CISO,Solar Photovoltaic,SUN,PV,0.8,0.8,(OP) Operating,OP,2016,12
+60281,"Altus Power America Management, LLC",70974,Kern HSD Highland HS Main,KSDH2,CA,CISO,Solar Photovoltaic,SUN,PV,0.3,0.3,(OP) Operating,OP,2016,12
+60281,"Altus Power America Management, LLC",70975,Kern HSD North HS,KSDN1,CA,CISO,Solar Photovoltaic,SUN,PV,0.2,0.2,(OP) Operating,OP,2017,3
+60281,"Altus Power America Management, LLC",70975,Kern HSD North HS,KSDN2,CA,CISO,Solar Photovoltaic,SUN,PV,0.8,0.8,(OP) Operating,OP,2017,3
+60281,"Altus Power America Management, LLC",70976,Kern HSD South HS,KSDS,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2016,12
+60281,"Altus Power America Management, LLC",70977,Kern HSD West HS,KSDW,CA,CISO,Solar Photovoltaic,SUN,PV,1.0,1.0,(OP) Operating,OP,2016,12
+70961,"W.W.Grainger, Inc.",70979,Grainger SFDC,SFDC,CA,TIDC,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,5
+70963,"TEC1, LLC",70981,Tri County Solar,S-1,KY,TVA,Solar Photovoltaic,SUN,PV,5.0,5.0,(OP) Operating,OP,2026,11
+70967,BlueWave Energy,70993,"BWC Whitin Reservoir, LLC",ES003,MA,ISNE,Batteries,MWH,BA,2.0,2.0,(OP) Operating,OP,2025,4
+70967,BlueWave Energy,70993,"BWC Whitin Reservoir, LLC",PV009,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2025,4
+70967,BlueWave Energy,70994,"BWC Dumplin Brook, LLC",ES001,MA,ISNE,Batteries,MWH,BA,4.9,4.9,(OP) Operating,OP,2023,12
+70967,BlueWave Energy,70994,"BWC Dumplin Brook, LLC",PV002,MA,ISNE,Solar Photovoltaic,SUN,PV,4.9,4.9,(OP) Operating,OP,2023,12
+70967,BlueWave Energy,70996,"BWC Greene Brook, LLC",ES002,MA,ISNE,Batteries,MWH,BA,2.0,2.0,(OP) Operating,OP,2024,4
+70967,BlueWave Energy,70996,"BWC Greene Brook, LLC",PV004,MA,ISNE,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2024,4
+70968,Ally Energy Solutions,70997,MTBT - Beardstown,8226,IL,MISO,Other Waste Biomass,OBG,IC,2.0,2.0,(OP) Operating,OP,2023,8
+70968,Ally Energy Solutions,70998,MTBT - Marshalltown,8224,IA,MISO,Other Waste Biomass,OBG,IC,1.4,1.4,(OP) Operating,OP,2023,7
+70968,Ally Energy Solutions,70999,MTBT - Ottumwa,8225,IA,MISO,Other Waste Biomass,OBG,IC,1.4,1.4,(OP) Operating,OP,2023,6
+60281,"Altus Power America Management, LLC",71014,CSU Pueblo,CSUBA,CO,WACM,Batteries,MWH,BA,1.2,1.2,(OP) Operating,OP,2021,10
+60281,"Altus Power America Management, LLC",71014,CSU Pueblo,CSUPV,CO,WACM,Solar Photovoltaic,SUN,PV,5.9,5.9,(OP) Operating,OP,2021,10
+70969,Erindale Energy LLC,71015,Kumquat Solar,KMPV1,MD,PJM,Solar Photovoltaic,SUN,PV,2.0,2.0,(OP) Operating,OP,2022,10

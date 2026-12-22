@@ -449,7 +449,10 @@ entity_id,entity_name,plant_id,plant_name,generator_id,state,balancing_authority
 6452,Florida Power & Light Co,621,Turkey Point,ST2,FL,FPL,Petroleum Liquids,RFO,ST,402.0,392.0,,,2013,12
 6455,"Duke Energy Florida, LLC",624,Avon Park,P1,FL,FPC,Natural Gas Fired Combustion Turbine,NG,GT,33.7,24.0,,,2020,10
 6455,"Duke Energy Florida, LLC",624,Avon Park,P2,FL,FPC,Petroleum Liquids,DFO,GT,33.7,24.0,,,2020,10
+6455,"Duke Energy Florida, LLC",627,Bayboro,P1,FL,FPC,Petroleum Liquids,DFO,GT,56.7,37.0,,,2026,11
+6455,"Duke Energy Florida, LLC",627,Bayboro,P2,FL,FPC,Petroleum Liquids,DFO,GT,56.7,18.5,,,2026,11
 6455,"Duke Energy Florida, LLC",627,Bayboro,P3,FL,FPC,Petroleum Liquids,DFO,GT,56.7,40.0,,,2025,6
+6455,"Duke Energy Florida, LLC",627,Bayboro,P4,FL,FPC,Petroleum Liquids,DFO,GT,56.7,41.0,,,2026,11
 6455,"Duke Energy Florida, LLC",628,Crystal River,1,FL,FPC,Conventional Steam Coal,BIT,ST,440.5,324.0,,,2018,12
 6455,"Duke Energy Florida, LLC",628,Crystal River,2,FL,FPC,Conventional Steam Coal,BIT,ST,523.8,442.0,,,2018,12
 6455,"Duke Energy Florida, LLC",628,Crystal River,3,FL,FPC,Nuclear,NUC,ST,890.4,860.0,,,2013,2

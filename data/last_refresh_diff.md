@@ -1,8 +1,8 @@
-# Refresh 2026-12-10T01:30:53Z
+# Refresh 2026-12-22T17:58:38Z
 
-7 companies: 1 new filing, 0 documents downloaded, models: 5 no-model, 2 unchanged, 0 errors. Finished 2026-12-10T01:30:59Z.
+7 companies: no new filings, 0 documents downloaded, models: 5 no-model, 2 unchanged, 0 errors. Finished 2026-12-22T17:58:50Z.
 
-EIA-860M: unchanged · 2026-10.
+EIA-860M: updated · 2026-11.
 
 ## CRWV
 
@@ -16,8 +16,7 @@ EIA-860M: unchanged · 2026-10.
 
 ## NVDA
 
-- New filings (1 of 109 tracked):
-  - 10-Q 2026-12-09 [0001045810-26-000101](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- New filings: none (109 tracked)
 - Model: no-model
 
 ## MSFT

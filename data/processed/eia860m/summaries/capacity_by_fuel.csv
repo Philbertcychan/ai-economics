@@ -1,17 +1,17 @@
 technology,units,nameplate_mw,net_summer_mw
-Natural Gas Fired Combined Cycle,1948,329589.3,296296.6
+Natural Gas Fired Combined Cycle,1949,329746.6,296497.1
 Conventional Steam Coal,445,181316.5,167235.5
-Solar Photovoltaic,8404,173502.7,172536.8
-Onshore Wind Turbine,1579,166333.5,165647.6
-Natural Gas Fired Combustion Turbine,2262,161833.9,137108.9
+Solar Photovoltaic,8501,176204.8,175252.7
+Onshore Wind Turbine,1580,166468.7,165797.6
+Natural Gas Fired Combustion Turbine,2264,162281.9,137556.9
 Nuclear,96,103698.4,98423.3
-Natural Gas Steam Turbine,547,82577.0,76081.4
-Conventional Hydroelectric,3981,80060.3,80041.2
-Batteries,1159,56734.0,56358.9
-Petroleum Liquids,3813,30497.7,26306.1
+Natural Gas Steam Turbine,548,82579.8,76083.2
+Conventional Hydroelectric,3981,80060.3,80043.8
+Batteries,1188,58000.1,57625.0
+Petroleum Liquids,3823,30370.3,26252.0
 Hydroelectric Pumped Storage,150,22224.1,23063.1
 Wood/Wood Waste Biomass,270,8006.1,7099.2
-Natural Gas Internal Combustion Engine,1886,7602.0,7326.8
+Natural Gas Internal Combustion Engine,1889,7611.9,7336.7
 Geothermal,164,4092.2,2713.9
 Municipal Solid Waste,73,2264.8,1891.4
 Other Gases,66,1946.1,1772.3
@@ -20,7 +20,7 @@ All Other,82,1650.0,1469.2
 Landfill Gas,1196,1564.1,1472.7
 Petroleum Coke,19,1490.9,1311.3
 Solar Thermal without Energy Storage,9,1000.0,986.4
-Other Waste Biomass,207,668.1,585.4
+Other Waste Biomass,210,672.9,590.2
 Solar Thermal with Energy Storage,3,405.0,405.6
 Other Natural Gas,180,350.4,343.6
 Coal Integrated Gasification Combined Cycle,1,331.5,555.0

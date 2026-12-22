@@ -1,0 +1,28 @@
+{
+  "ticker": "NVDA",
+  "cik": "0001045810",
+  "pulled_at": "2026-12-22T17:58:40Z",
+  "files": [
+    {
+      "path": "companyfacts.json",
+      "bytes": 4146627,
+      "sha256": "7988499a02062e73c52c5e49154dcd9c69f82a1d0809af3b5432f087e701de66",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "fetched_at": "2026-12-22T17:58:40Z"
+    },
+    {
+      "path": "submissions-001.json",
+      "bytes": 242974,
+      "sha256": "aab8ae613ab31aac84faf422444852cdc2a36add9bca5cd0ff4cd4ecb9bb41bc",
+      "source_url": "https://data.sec.gov/submissions/CIK0001045810-submissions-001.json",
+      "fetched_at": "2026-12-22T17:58:39Z"
+    },
+    {
+      "path": "submissions.json",
+      "bytes": 160306,
+      "sha256": "72837b31f39ad6ae73e1a684f8df269876f93bd07364408034d5d4ece7887183",
+      "source_url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "fetched_at": "2026-12-22T17:58:39Z"
+    }
+  ]
+}

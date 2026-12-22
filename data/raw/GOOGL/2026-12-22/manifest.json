@@ -1,0 +1,28 @@
+{
+  "ticker": "GOOGL",
+  "cik": "0001652044",
+  "pulled_at": "2026-12-22T17:58:41Z",
+  "files": [
+    {
+      "path": "companyfacts.json",
+      "bytes": 3251685,
+      "sha256": "e4b7685f57b8d6fc9be74c23dc891dfd81de5716d0551338914385fa11bf43a6",
+      "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "fetched_at": "2026-12-22T17:58:41Z"
+    },
+    {
+      "path": "submissions-001.json",
+      "bytes": 276200,
+      "sha256": "bf50564e193f2bf9bf3745189f1f8a6560345a0bcc1ada573a591eceb4d39eb6",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044-submissions-001.json",
+      "fetched_at": "2026-12-22T17:58:40Z"
+    },
+    {
+      "path": "submissions.json",
+      "bytes": 151917,
+      "sha256": "40dc7622d2545b7a645035f5867aa15d5cf6cd3db45b7961d7a6eb9bf45da9c0",
+      "source_url": "https://data.sec.gov/submissions/CIK0001652044.json",
+      "fetched_at": "2026-12-22T17:58:40Z"
+    }
+  ]
+}
